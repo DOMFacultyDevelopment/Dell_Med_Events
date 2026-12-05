@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-05T00:45:08.158008+00:00",
+  "updated": "2026-12-05T15:22:59.590216+00:00",
   "counts": {
     "public": 1,
     "internal": 167,
-    "ut": 1557
+    "ut": 1592
   },
   "events": [
     {
@@ -292,6 +292,13 @@
       "url": "https://calendar.utexas.edu/event/ut-staff-faculty-discount-week-2026",
       "start": "2026-12-06",
       "location": "Blanton Museum of Art (BMA)"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Volleyball at (4) TCU",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-volleyball-at-4-tcu",
+      "start": "2026-12-06",
+      "location": "Fort Worth, Texas, Schollmaier Arena"
     },
     {
       "source": "ut",
@@ -5090,6 +5097,13 @@
     },
     {
       "source": "ut",
+      "title": "The Azarians Live at The Cactus Cafe!",
+      "url": "https://calendar.utexas.edu/event/the-azarians-live-at-the-cactus-cafe",
+      "start": "2027-01-22",
+      "location": "Cactus Cafe"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Men's Swimming and Diving vs Eddie Reese Showdown",
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-swimming-and-diving-vs-eddie-reese-showdown",
       "start": "2027-01-22",
@@ -7020,6 +7034,13 @@
     },
     {
       "source": "ut",
+      "title": "David Schaefer Live at The Cactus Cafe!",
+      "url": "https://calendar.utexas.edu/event/david-schaefer-live-at-the-cactus-cafe",
+      "start": "2027-02-13",
+      "location": "Cactus Cafe"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-13",
@@ -7122,6 +7143,13 @@
       "url": "https://calendar.utexas.edu/event/the-legend-of-korra-in-concert",
       "start": "2027-02-14",
       "location": "Bass Concert Hall, Performing Arts Center (PAC)"
+    },
+    {
+      "source": "ut",
+      "title": "Tody Castillo Live at The Cactus Cafe!",
+      "url": "https://calendar.utexas.edu/event/tody-castillo-live-at-the-cactus-cafe",
+      "start": "2027-02-14",
+      "location": "Cactus Cafe"
     },
     {
       "source": "ut",
@@ -7595,6 +7623,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-02-19",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-19",
@@ -7707,6 +7742,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-02-20",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-20",
@@ -7795,6 +7837,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-21",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-02-21",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
     },
     {
       "source": "ut",
@@ -7889,6 +7938,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-02-22",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-22",
@@ -7935,6 +7991,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-23",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-02-23",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
     },
     {
       "source": "ut",
@@ -8042,6 +8105,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-02-24",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-24",
@@ -8140,6 +8210,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-25",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-02-25",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
     },
     {
       "source": "ut",
@@ -8272,6 +8349,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-02-26",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-26",
@@ -8377,6 +8461,13 @@
     },
     {
       "source": "ut",
+      "title": "Chamber Orchestra",
+      "url": "https://calendar.utexas.edu/event/chamber-orchestra-6245",
+      "start": "2027-02-27",
+      "location": "Bates Recital Hall, Music Building (MRH), Bates Recital Hall"
+    },
+    {
+      "source": "ut",
       "title": "Comics and Zines: Staff Picks from the Benson Collection",
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-27",
@@ -8395,6 +8486,13 @@
       "url": "https://calendar.utexas.edu/event/community-health-intervention-planning-training",
       "start": "2027-02-27",
       "location": "Virtual"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-02-27",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
     },
     {
       "source": "ut",
@@ -8444,6 +8542,13 @@
       "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-meet-me-in-the-mirror-maze",
       "start": "2027-02-27",
       "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), LAB Theatre"
+    },
+    {
+      "source": "ut",
+      "title": "UTNT (UT New Theatre): The Age of Genius",
+      "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-the-age-of-genius",
+      "start": "2027-02-27",
+      "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), Oscar G. Brockett Theatre"
     },
     {
       "source": "ut",
@@ -8503,6 +8608,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-02-28",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-28",
@@ -8556,6 +8668,13 @@
       "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-meet-me-in-the-mirror-maze",
       "start": "2027-02-28",
       "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), LAB Theatre"
+    },
+    {
+      "source": "ut",
+      "title": "UTNT (UT New Theatre): The Age of Genius",
+      "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-the-age-of-genius",
+      "start": "2027-02-28",
+      "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), Oscar G. Brockett Theatre"
     },
     {
       "source": "ut",
@@ -8615,6 +8734,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-03-01",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-03-01",
@@ -8654,6 +8780,13 @@
       "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-meet-me-in-the-mirror-maze",
       "start": "2027-03-01",
       "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), LAB Theatre"
+    },
+    {
+      "source": "ut",
+      "title": "UTNT (UT New Theatre): The Age of Genius",
+      "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-the-age-of-genius",
+      "start": "2027-03-01",
+      "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), Oscar G. Brockett Theatre"
     },
     {
       "source": "ut",
@@ -8709,6 +8842,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-03-02",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-03-02",
@@ -8758,6 +8898,13 @@
       "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-meet-me-in-the-mirror-maze",
       "start": "2027-03-02",
       "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), LAB Theatre"
+    },
+    {
+      "source": "ut",
+      "title": "UTNT (UT New Theatre): The Age of Genius",
+      "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-the-age-of-genius",
+      "start": "2027-03-02",
+      "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), Oscar G. Brockett Theatre"
     },
     {
       "source": "ut",
@@ -8824,6 +8971,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-03-03",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-03-03",
@@ -8873,6 +9027,13 @@
     },
     {
       "source": "ut",
+      "title": "UTNT (UT New Theatre): The Age of Genius",
+      "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-the-age-of-genius",
+      "start": "2027-03-03",
+      "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), Oscar G. Brockett Theatre"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Men's Basketball vs Missouri - presented by Texas Disposal Systems",
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-basketball-vs-missouri-2852",
       "start": "2027-03-03",
@@ -8912,6 +9073,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-03-04",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-03-04",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
     },
     {
       "source": "ut",
@@ -8974,6 +9142,13 @@
     },
     {
       "source": "ut",
+      "title": "UTNT (UT New Theatre): The Age of Genius",
+      "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-the-age-of-genius",
+      "start": "2027-03-04",
+      "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), Oscar G. Brockett Theatre"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Men's Swimming and Diving vs Last Chance Meet",
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-swimming-and-diving-vs-last-chance-meet",
       "start": "2027-03-04",
@@ -9020,6 +9195,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-03-05",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Teaching &amp\\;amp\\; Instructional Sites in Art Education:  Art to the People",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
+      "start": "2027-03-05",
+      "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
     },
     {
       "source": "ut",
@@ -9079,6 +9261,13 @@
     },
     {
       "source": "ut",
+      "title": "UTNT (UT New Theatre): The Age of Genius",
+      "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-the-age-of-genius",
+      "start": "2027-03-05",
+      "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), Oscar G. Brockett Theatre"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Baseball vs Loyola Marymount",
       "url": "https://calendar.utexas.edu/event/university-of-texas-baseball-vs-loyola-marymount",
       "start": "2027-03-05",
@@ -9135,6 +9324,13 @@
     },
     {
       "source": "ut",
+      "title": "UTNT (UT New Theatre): The Age of Genius",
+      "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-the-age-of-genius",
+      "start": "2027-03-06",
+      "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), Oscar G. Brockett Theatre"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Baseball vs Loyola Marymount",
       "url": "https://calendar.utexas.edu/event/university-of-texas-baseball-vs-loyola-marymount-4101",
       "start": "2027-03-06",
@@ -9174,6 +9370,13 @@
       "url": "https://calendar.utexas.edu/event/spring-graduate-course-battery-systems-engineering",
       "start": "2027-03-07",
       "location": null
+    },
+    {
+      "source": "ut",
+      "title": "UTNT (UT New Theatre): The Age of Genius",
+      "url": "https://calendar.utexas.edu/event/utnt-ut-new-theatre-the-age-of-genius",
+      "start": "2027-03-07",
+      "location": "Oscar G. Brockett Theatre, F. Loren Winship Drama Building (WIN), Oscar G. Brockett Theatre"
     },
     {
       "source": "ut",
@@ -11748,10 +11951,24 @@
     },
     {
       "source": "ut",
+      "title": "Envy and History: Demonic Causes of Historical Change in Late Antiquity",
+      "url": "https://calendar.utexas.edu/event/tbd-8667",
+      "start": "2027-04-22",
+      "location": "Texas Union Building (UNB), Eastwoods Room (UNB 2.102)"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-04-22",
       "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
+    },
+    {
+      "source": "ut",
+      "title": "Hullabaloo Hooray: The History of Texas Spirit",
+      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
+      "start": "2027-04-22",
+      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
     },
     {
       "source": "internal",
@@ -11762,6 +11979,20 @@
       "location": "",
       "speaker": null,
       "end": null
+    },
+    {
+      "source": "ut",
+      "title": "SMART Recovery",
+      "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
+      "start": "2027-04-22",
+      "location": "Center for Students in Recovery, WCP 2.112"
+    },
+    {
+      "source": "ut",
+      "title": "Spring Graduate Course - Battery Systems Engineering",
+      "url": "https://calendar.utexas.edu/event/spring-graduate-course-battery-systems-engineering",
+      "start": "2027-04-22",
+      "location": null
     },
     {
       "source": "ut",
@@ -11783,6 +12014,20 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-tennis-vs-sec-tournament",
       "start": "2027-04-22",
       "location": "Baton Rouge, La."
+    },
+    {
+      "source": "ut",
+      "title": "WCAAR Weekly Meeting -  Marisa Roberto (Scripps)",
+      "url": "https://calendar.utexas.edu/event/wcaar-weekly-meeting-marisa-roberto-scripps",
+      "start": "2027-04-22",
+      "location": "HDB 1.208"
+    },
+    {
+      "source": "ut",
+      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
+      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
+      "start": "2027-04-23",
+      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
     },
     {
       "source": "internal",
