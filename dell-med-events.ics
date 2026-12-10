@@ -6,26 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Dell Med Events
 X-WR-CALDESC:Aggregated events from Dell Medical School and UT Austin
 BEGIN:VEVENT
-UID:0-20261209-internal@dell-med-events
-DTSTAMP:20261209T201629Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:DSPC Discovery and Investigation Seminar Series (4:00pm – 5:00 pm)
-DESCRIPTION:Time: 4:00pm – 5:00 pm\nSource: internal\nMore info: https://intranet.dellmed.utexas.edu/event/1026267/
-URL:https://intranet.dellmed.utexas.edu/event/1026267/
-END:VEVENT
-BEGIN:VEVENT
-UID:1-20261209-internal@dell-med-events
-DTSTAMP:20261209T201629Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Office of Faculty Academic Affairs: Wednesday Office Hours (3:00pm – 4:00 pm)
-DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intranet.dellmed.utexas.edu/event/739952/2026/12/09
-URL:https://intranet.dellmed.utexas.edu/event/739952/2026/12/09
-END:VEVENT
-BEGIN:VEVENT
-UID:2-20261210-public@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:0-20261210-public@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:2026 Pediatric to Adult Cardio AI Conference: Digital Twins (All Day)
@@ -34,8 +16,8 @@ LOCATION:AT&T Executive Education and Conference Center
 URL:https://dellmed.utexas.edu/events/peds-cardio-ai-conference-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:3-20261210-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:1-20261210-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -43,8 +25,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2026/12/10
 END:VEVENT
 BEGIN:VEVENT
-UID:4-20261210-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:2-20261210-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Talent Acquisition Office Hours (11:00am – 12:00 pm)
@@ -52,8 +34,8 @@ DESCRIPTION:Time: 11:00am – 12:00 pm\nSource: internal\nMore info: https://int
 URL:https://intranet.dellmed.utexas.edu/event/1017682/2026/12/10
 END:VEVENT
 BEGIN:VEVENT
-UID:5-20261215-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:3-20261215-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -61,8 +43,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2026/12/15
 END:VEVENT
 BEGIN:VEVENT
-UID:6-20261215-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:4-20261215-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Peds Faculty Promotion Office Hours (4:30pm – 6:00 pm)
@@ -70,8 +52,8 @@ DESCRIPTION:Time: 4:30pm – 6:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1038604/2026/12/15
 END:VEVENT
 BEGIN:VEVENT
-UID:7-20261215-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:5-20261215-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Talent Acquisition Office Hours (11:00am – 12:00 pm)
@@ -79,8 +61,8 @@ DESCRIPTION:Time: 11:00am – 12:00 pm\nSource: internal\nMore info: https://int
 URL:https://intranet.dellmed.utexas.edu/event/1017682/2026/12/15
 END:VEVENT
 BEGIN:VEVENT
-UID:8-20261216-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:6-20261216-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -88,8 +70,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2026/12/16
 END:VEVENT
 BEGIN:VEVENT
-UID:9-20261217-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:7-20261217-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Bi-Monthly Office of Research Office Hours (1:30pm – 2:30 pm)
@@ -97,8 +79,8 @@ DESCRIPTION:Time: 1:30pm – 2:30 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/993169/2026/12/17
 END:VEVENT
 BEGIN:VEVENT
-UID:10-20261217-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:8-20261217-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -106,8 +88,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2026/12/17
 END:VEVENT
 BEGIN:VEVENT
-UID:11-20261217-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:9-20261217-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Medical Education Research Office Hours (12:00pm – 1:00 pm)
@@ -115,8 +97,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/766328/2026/12/17
 END:VEVENT
 BEGIN:VEVENT
-UID:12-20261217-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:10-20261217-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Talent Acquisition Office Hours (11:00am – 12:00 pm)
@@ -124,8 +106,8 @@ DESCRIPTION:Time: 11:00am – 12:00 pm\nSource: internal\nMore info: https://int
 URL:https://intranet.dellmed.utexas.edu/event/1017682/2026/12/17
 END:VEVENT
 BEGIN:VEVENT
-UID:13-20261218-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:11-20261218-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Office of Faculty Academic Affairs: Friday Office Hours (8:00am – 9:00 am)
@@ -133,8 +115,8 @@ DESCRIPTION:Time: 8:00am – 9:00 am\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1018487/2026/12/18
 END:VEVENT
 BEGIN:VEVENT
-UID:14-20261222-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:12-20261222-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -142,8 +124,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2026/12/22
 END:VEVENT
 BEGIN:VEVENT
-UID:15-20261222-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:13-20261222-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Quality Improvement Coaching Office Hours (1:00pm – 2:00 pm)
@@ -151,8 +133,8 @@ DESCRIPTION:Time: 1:00pm – 2:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1039334/2026/12/22
 END:VEVENT
 BEGIN:VEVENT
-UID:16-20261222-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:14-20261222-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Talent Acquisition Office Hours (11:00am – 12:00 pm)
@@ -160,8 +142,8 @@ DESCRIPTION:Time: 11:00am – 12:00 pm\nSource: internal\nMore info: https://int
 URL:https://intranet.dellmed.utexas.edu/event/1017682/2026/12/22
 END:VEVENT
 BEGIN:VEVENT
-UID:17-20261224-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:15-20261224-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -169,8 +151,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2026/12/24
 END:VEVENT
 BEGIN:VEVENT
-UID:18-20261224-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:16-20261224-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Talent Acquisition Office Hours (11:00am – 12:00 pm)
@@ -178,8 +160,8 @@ DESCRIPTION:Time: 11:00am – 12:00 pm\nSource: internal\nMore info: https://int
 URL:https://intranet.dellmed.utexas.edu/event/1017682/2026/12/24
 END:VEVENT
 BEGIN:VEVENT
-UID:19-20261229-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:17-20261229-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -187,8 +169,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2026/12/29
 END:VEVENT
 BEGIN:VEVENT
-UID:20-20261229-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:18-20261229-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Talent Acquisition Office Hours (11:00am – 12:00 pm)
@@ -196,8 +178,8 @@ DESCRIPTION:Time: 11:00am – 12:00 pm\nSource: internal\nMore info: https://int
 URL:https://intranet.dellmed.utexas.edu/event/1017682/2026/12/29
 END:VEVENT
 BEGIN:VEVENT
-UID:21-20261230-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:19-20261230-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -205,8 +187,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2026/12/30
 END:VEVENT
 BEGIN:VEVENT
-UID:22-20261231-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:20-20261231-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -214,8 +196,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2026/12/31
 END:VEVENT
 BEGIN:VEVENT
-UID:23-20261231-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:21-20261231-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Talent Acquisition Office Hours (11:00am – 12:00 pm)
@@ -223,8 +205,8 @@ DESCRIPTION:Time: 11:00am – 12:00 pm\nSource: internal\nMore info: https://int
 URL:https://intranet.dellmed.utexas.edu/event/1017682/2026/12/31
 END:VEVENT
 BEGIN:VEVENT
-UID:24-20270105-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:22-20270105-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -232,8 +214,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/01/05
 END:VEVENT
 BEGIN:VEVENT
-UID:25-20270106-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:23-20270106-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Office of Faculty Academic Affairs: Wednesday Office Hours (3:00pm – 4:00 pm)
@@ -241,8 +223,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/739952/2027/01/06
 END:VEVENT
 BEGIN:VEVENT
-UID:26-20270107-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:24-20270107-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -250,8 +232,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/01/07
 END:VEVENT
 BEGIN:VEVENT
-UID:27-20270112-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:25-20270112-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -259,8 +241,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/01/12
 END:VEVENT
 BEGIN:VEVENT
-UID:28-20270113-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:26-20270113-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:DSPC Discovery and Investigation Seminar Series (4:00pm – 5:00 pm)
@@ -268,8 +250,8 @@ DESCRIPTION:Time: 4:00pm – 5:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1026268/
 END:VEVENT
 BEGIN:VEVENT
-UID:29-20270113-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:27-20270113-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -277,8 +259,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/01/13
 END:VEVENT
 BEGIN:VEVENT
-UID:30-20270114-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:28-20270114-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -286,8 +268,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/01/14
 END:VEVENT
 BEGIN:VEVENT
-UID:31-20270115-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:29-20270115-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Office of Faculty Academic Affairs: Friday Office Hours (8:00am – 9:00 am)
@@ -295,8 +277,8 @@ DESCRIPTION:Time: 8:00am – 9:00 am\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1018487/2027/01/15
 END:VEVENT
 BEGIN:VEVENT
-UID:32-20270119-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:30-20270119-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -304,8 +286,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/01/19
 END:VEVENT
 BEGIN:VEVENT
-UID:33-20270119-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:31-20270119-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Peds Faculty Promotion Office Hours (4:30pm – 6:00 pm)
@@ -313,8 +295,8 @@ DESCRIPTION:Time: 4:30pm – 6:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1038604/2027/01/19
 END:VEVENT
 BEGIN:VEVENT
-UID:34-20270120-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:32-20270120-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Office of Faculty Academic Affairs: Wednesday Office Hours (3:00pm – 4:00 pm)
@@ -322,8 +304,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/739952/2027/01/20
 END:VEVENT
 BEGIN:VEVENT
-UID:35-20270121-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:33-20270121-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -331,8 +313,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/01/21
 END:VEVENT
 BEGIN:VEVENT
-UID:36-20270121-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:34-20270121-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Medical Education Research Office Hours (12:00pm – 1:00 pm)
@@ -340,8 +322,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/766328/2027/01/21
 END:VEVENT
 BEGIN:VEVENT
-UID:37-20270122-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:35-20270122-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Dell Med Staff Connect: Meet. Share. Build Connections. (12:00pm – 1:00 pm)
@@ -349,8 +331,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/1060523/
 END:VEVENT
 BEGIN:VEVENT
-UID:38-20270126-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:36-20270126-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -358,8 +340,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/01/26
 END:VEVENT
 BEGIN:VEVENT
-UID:39-20270126-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:37-20270126-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Quality Improvement Coaching Office Hours (1:00pm – 2:00 pm)
@@ -367,8 +349,8 @@ DESCRIPTION:Time: 1:00pm – 2:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1039334/2027/01/26
 END:VEVENT
 BEGIN:VEVENT
-UID:40-20270127-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:38-20270127-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -376,8 +358,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/01/27
 END:VEVENT
 BEGIN:VEVENT
-UID:41-20270128-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:39-20270128-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -385,8 +367,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/01/28
 END:VEVENT
 BEGIN:VEVENT
-UID:42-20270129-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:40-20270129-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Office of Faculty Academic Affairs: Friday Office Hours (8:00am – 9:00 am)
@@ -394,8 +376,8 @@ DESCRIPTION:Time: 8:00am – 9:00 am\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1018487/2027/01/29
 END:VEVENT
 BEGIN:VEVENT
-UID:43-20270202-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:41-20270202-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -403,8 +385,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/02/02
 END:VEVENT
 BEGIN:VEVENT
-UID:44-20270203-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:42-20270203-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Office of Faculty Academic Affairs: Wednesday Office Hours (3:00pm – 4:00 pm)
@@ -412,8 +394,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/739952/2027/02/03
 END:VEVENT
 BEGIN:VEVENT
-UID:45-20270204-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:43-20270204-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -421,8 +403,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/02/04
 END:VEVENT
 BEGIN:VEVENT
-UID:46-20270209-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:44-20270209-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -430,8 +412,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/02/09
 END:VEVENT
 BEGIN:VEVENT
-UID:47-20270210-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:45-20270210-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -439,8 +421,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/02/10
 END:VEVENT
 BEGIN:VEVENT
-UID:48-20270211-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:46-20270211-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -448,8 +430,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/02/11
 END:VEVENT
 BEGIN:VEVENT
-UID:49-20270216-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:47-20270216-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -457,8 +439,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/02/16
 END:VEVENT
 BEGIN:VEVENT
-UID:50-20270216-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:48-20270216-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Peds Faculty Promotion Office Hours (4:30pm – 6:00 pm)
@@ -466,8 +448,8 @@ DESCRIPTION:Time: 4:30pm – 6:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1038604/2027/02/16
 END:VEVENT
 BEGIN:VEVENT
-UID:51-20270217-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:49-20270217-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:DSPC Discovery and Investigation Seminar Series (4:00pm – 5:00 pm)
@@ -475,8 +457,8 @@ DESCRIPTION:Time: 4:00pm – 5:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1026269/
 END:VEVENT
 BEGIN:VEVENT
-UID:52-20270218-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:50-20270218-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -484,8 +466,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/02/18
 END:VEVENT
 BEGIN:VEVENT
-UID:53-20270218-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:51-20270218-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Medical Education Research Office Hours (12:00pm – 1:00 pm)
@@ -493,8 +475,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/766328/2027/02/18
 END:VEVENT
 BEGIN:VEVENT
-UID:54-20270223-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:52-20270223-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -502,8 +484,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/02/23
 END:VEVENT
 BEGIN:VEVENT
-UID:55-20270223-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:53-20270223-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Quality Improvement Coaching Office Hours (1:00pm – 2:00 pm)
@@ -511,8 +493,8 @@ DESCRIPTION:Time: 1:00pm – 2:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1039334/2027/02/23
 END:VEVENT
 BEGIN:VEVENT
-UID:56-20270224-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:54-20270224-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -520,8 +502,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/02/24
 END:VEVENT
 BEGIN:VEVENT
-UID:57-20270225-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:55-20270225-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -529,8 +511,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/02/25
 END:VEVENT
 BEGIN:VEVENT
-UID:58-20270302-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:56-20270302-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Cybersecurity & Compliance Office Hour (12:00pm – 1:00 pm)
@@ -538,8 +520,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/751984/2027/03/02
 END:VEVENT
 BEGIN:VEVENT
-UID:59-20270302-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:57-20270302-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -547,8 +529,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/03/02
 END:VEVENT
 BEGIN:VEVENT
-UID:60-20270304-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:58-20270304-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -556,8 +538,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/03/04
 END:VEVENT
 BEGIN:VEVENT
-UID:61-20270309-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:59-20270309-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -565,8 +547,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/03/09
 END:VEVENT
 BEGIN:VEVENT
-UID:62-20270310-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:60-20270310-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:DSPC Discovery and Investigation Seminar Series (4:00pm – 5:00 pm)
@@ -574,8 +556,8 @@ DESCRIPTION:Time: 4:00pm – 5:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1026270/
 END:VEVENT
 BEGIN:VEVENT
-UID:63-20270310-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:61-20270310-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -583,8 +565,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/03/10
 END:VEVENT
 BEGIN:VEVENT
-UID:64-20270311-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:62-20270311-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -592,8 +574,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/03/11
 END:VEVENT
 BEGIN:VEVENT
-UID:65-20270316-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:63-20270316-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -601,8 +583,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/03/16
 END:VEVENT
 BEGIN:VEVENT
-UID:66-20270316-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:64-20270316-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Peds Faculty Promotion Office Hours (4:30pm – 6:00 pm)
@@ -610,8 +592,8 @@ DESCRIPTION:Time: 4:30pm – 6:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1038604/2027/03/16
 END:VEVENT
 BEGIN:VEVENT
-UID:67-20270318-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:65-20270318-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -619,8 +601,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/03/18
 END:VEVENT
 BEGIN:VEVENT
-UID:68-20270318-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:66-20270318-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Medical Education Research Office Hours (12:00pm – 1:00 pm)
@@ -628,8 +610,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/766328/2027/03/18
 END:VEVENT
 BEGIN:VEVENT
-UID:69-20270323-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:67-20270323-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -637,8 +619,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/03/23
 END:VEVENT
 BEGIN:VEVENT
-UID:70-20270323-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:68-20270323-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Quality Improvement Coaching Office Hours (1:00pm – 2:00 pm)
@@ -646,8 +628,8 @@ DESCRIPTION:Time: 1:00pm – 2:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1039334/2027/03/23
 END:VEVENT
 BEGIN:VEVENT
-UID:71-20270324-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:69-20270324-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -655,8 +637,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/03/24
 END:VEVENT
 BEGIN:VEVENT
-UID:72-20270325-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:70-20270325-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -664,8 +646,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/03/25
 END:VEVENT
 BEGIN:VEVENT
-UID:73-20270330-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:71-20270330-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -673,8 +655,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/03/30
 END:VEVENT
 BEGIN:VEVENT
-UID:74-20270401-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:72-20270401-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -682,8 +664,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/04/01
 END:VEVENT
 BEGIN:VEVENT
-UID:75-20270406-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:73-20270406-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -691,8 +673,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/04/06
 END:VEVENT
 BEGIN:VEVENT
-UID:76-20270407-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:74-20270407-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:DSPC Discovery and Investigation Seminar Series (4:00pm – 5:00 pm)
@@ -700,8 +682,8 @@ DESCRIPTION:Time: 4:00pm – 5:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1026271/
 END:VEVENT
 BEGIN:VEVENT
-UID:77-20270407-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:75-20270407-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -709,8 +691,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/04/07
 END:VEVENT
 BEGIN:VEVENT
-UID:78-20270408-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:76-20270408-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -718,8 +700,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/04/08
 END:VEVENT
 BEGIN:VEVENT
-UID:79-20270413-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:77-20270413-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -727,8 +709,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/04/13
 END:VEVENT
 BEGIN:VEVENT
-UID:80-20270415-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:78-20270415-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -736,8 +718,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/04/15
 END:VEVENT
 BEGIN:VEVENT
-UID:81-20270415-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:79-20270415-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Medical Education Research Office Hours (12:00pm – 1:00 pm)
@@ -745,8 +727,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/766328/2027/04/15
 END:VEVENT
 BEGIN:VEVENT
-UID:82-20270420-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:80-20270420-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -754,8 +736,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/04/20
 END:VEVENT
 BEGIN:VEVENT
-UID:83-20270420-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:81-20270420-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Peds Faculty Promotion Office Hours (4:30pm – 6:00 pm)
@@ -763,8 +745,8 @@ DESCRIPTION:Time: 4:30pm – 6:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1038604/2027/04/20
 END:VEVENT
 BEGIN:VEVENT
-UID:84-20270421-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:82-20270421-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -772,8 +754,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/04/21
 END:VEVENT
 BEGIN:VEVENT
-UID:85-20270422-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:83-20270422-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -781,8 +763,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/04/22
 END:VEVENT
 BEGIN:VEVENT
-UID:86-20270427-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:84-20270427-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -790,8 +772,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/04/27
 END:VEVENT
 BEGIN:VEVENT
-UID:87-20270427-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:85-20270427-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Quality Improvement Coaching Office Hours (1:00pm – 2:00 pm)
@@ -799,8 +781,8 @@ DESCRIPTION:Time: 1:00pm – 2:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1039334/2027/04/27
 END:VEVENT
 BEGIN:VEVENT
-UID:88-20270429-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:86-20270429-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -808,8 +790,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/04/29
 END:VEVENT
 BEGIN:VEVENT
-UID:89-20270504-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:87-20270504-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -817,8 +799,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/05/04
 END:VEVENT
 BEGIN:VEVENT
-UID:90-20270505-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:88-20270505-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -826,8 +808,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/05/05
 END:VEVENT
 BEGIN:VEVENT
-UID:91-20270506-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:89-20270506-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -835,8 +817,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/05/06
 END:VEVENT
 BEGIN:VEVENT
-UID:92-20270511-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:90-20270511-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -844,8 +826,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/05/11
 END:VEVENT
 BEGIN:VEVENT
-UID:93-20270513-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:91-20270513-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -853,8 +835,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/05/13
 END:VEVENT
 BEGIN:VEVENT
-UID:94-20270518-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:92-20270518-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -862,8 +844,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/05/18
 END:VEVENT
 BEGIN:VEVENT
-UID:95-20270518-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:93-20270518-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Peds Faculty Promotion Office Hours (4:30pm – 6:00 pm)
@@ -871,8 +853,8 @@ DESCRIPTION:Time: 4:30pm – 6:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1038604/2027/05/18
 END:VEVENT
 BEGIN:VEVENT
-UID:96-20270519-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:94-20270519-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -880,8 +862,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/05/19
 END:VEVENT
 BEGIN:VEVENT
-UID:97-20270520-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:95-20270520-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -889,8 +871,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/05/20
 END:VEVENT
 BEGIN:VEVENT
-UID:98-20270520-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:96-20270520-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Medical Education Research Office Hours (12:00pm – 1:00 pm)
@@ -898,8 +880,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/766328/2027/05/20
 END:VEVENT
 BEGIN:VEVENT
-UID:99-20270525-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:97-20270525-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -907,8 +889,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/05/25
 END:VEVENT
 BEGIN:VEVENT
-UID:100-20270525-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:98-20270525-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Quality Improvement Coaching Office Hours (1:00pm – 2:00 pm)
@@ -916,8 +898,8 @@ DESCRIPTION:Time: 1:00pm – 2:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1039334/2027/05/25
 END:VEVENT
 BEGIN:VEVENT
-UID:101-20270527-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:99-20270527-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -925,8 +907,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/05/27
 END:VEVENT
 BEGIN:VEVENT
-UID:102-20270601-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:100-20270601-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Cybersecurity & Compliance Office Hour (12:00pm – 1:00 pm)
@@ -934,8 +916,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/751984/2027/06/01
 END:VEVENT
 BEGIN:VEVENT
-UID:103-20270601-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:101-20270601-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -943,8 +925,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/06/01
 END:VEVENT
 BEGIN:VEVENT
-UID:104-20270602-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:102-20270602-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -952,8 +934,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/06/02
 END:VEVENT
 BEGIN:VEVENT
-UID:105-20270603-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:103-20270603-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -961,8 +943,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/06/03
 END:VEVENT
 BEGIN:VEVENT
-UID:106-20270608-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:104-20270608-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -970,8 +952,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/06/08
 END:VEVENT
 BEGIN:VEVENT
-UID:107-20270610-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:105-20270610-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -979,8 +961,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/06/10
 END:VEVENT
 BEGIN:VEVENT
-UID:108-20270615-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:106-20270615-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -988,8 +970,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/06/15
 END:VEVENT
 BEGIN:VEVENT
-UID:109-20270615-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:107-20270615-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Peds Faculty Promotion Office Hours (4:30pm – 6:00 pm)
@@ -997,8 +979,8 @@ DESCRIPTION:Time: 4:30pm – 6:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1038604/2027/06/15
 END:VEVENT
 BEGIN:VEVENT
-UID:110-20270616-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:108-20270616-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -1006,8 +988,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/06/16
 END:VEVENT
 BEGIN:VEVENT
-UID:111-20270617-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:109-20270617-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1015,8 +997,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/06/17
 END:VEVENT
 BEGIN:VEVENT
-UID:112-20270617-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:110-20270617-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Medical Education Research Office Hours (12:00pm – 1:00 pm)
@@ -1024,8 +1006,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/766328/2027/06/17
 END:VEVENT
 BEGIN:VEVENT
-UID:113-20270622-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:111-20270622-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1033,8 +1015,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/06/22
 END:VEVENT
 BEGIN:VEVENT
-UID:114-20270622-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:112-20270622-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Quality Improvement Coaching Office Hours (1:00pm – 2:00 pm)
@@ -1042,8 +1024,8 @@ DESCRIPTION:Time: 1:00pm – 2:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1039334/2027/06/22
 END:VEVENT
 BEGIN:VEVENT
-UID:115-20270624-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:113-20270624-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1051,8 +1033,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/06/24
 END:VEVENT
 BEGIN:VEVENT
-UID:116-20270629-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:114-20270629-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1060,8 +1042,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/06/29
 END:VEVENT
 BEGIN:VEVENT
-UID:117-20270630-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:115-20270630-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -1069,8 +1051,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/06/30
 END:VEVENT
 BEGIN:VEVENT
-UID:118-20270701-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:116-20270701-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1078,8 +1060,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/07/01
 END:VEVENT
 BEGIN:VEVENT
-UID:119-20270706-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:117-20270706-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1087,8 +1069,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/07/06
 END:VEVENT
 BEGIN:VEVENT
-UID:120-20270708-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:118-20270708-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1096,8 +1078,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/07/08
 END:VEVENT
 BEGIN:VEVENT
-UID:121-20270713-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:119-20270713-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1105,8 +1087,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/07/13
 END:VEVENT
 BEGIN:VEVENT
-UID:122-20270714-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:120-20270714-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -1114,8 +1096,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/07/14
 END:VEVENT
 BEGIN:VEVENT
-UID:123-20270715-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:121-20270715-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1123,8 +1105,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/07/15
 END:VEVENT
 BEGIN:VEVENT
-UID:124-20270715-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:122-20270715-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Medical Education Research Office Hours (12:00pm – 1:00 pm)
@@ -1132,8 +1114,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/766328/2027/07/15
 END:VEVENT
 BEGIN:VEVENT
-UID:125-20270720-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:123-20270720-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1141,8 +1123,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/07/20
 END:VEVENT
 BEGIN:VEVENT
-UID:126-20270720-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:124-20270720-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:Peds Faculty Promotion Office Hours (4:30pm – 6:00 pm)
@@ -1150,8 +1132,8 @@ DESCRIPTION:Time: 4:30pm – 6:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1038604/2027/07/20
 END:VEVENT
 BEGIN:VEVENT
-UID:127-20270722-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:125-20270722-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1159,8 +1141,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/07/22
 END:VEVENT
 BEGIN:VEVENT
-UID:128-20270727-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:126-20270727-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1168,8 +1150,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/07/27
 END:VEVENT
 BEGIN:VEVENT
-UID:129-20270727-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:127-20270727-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Quality Improvement Coaching Office Hours (1:00pm – 2:00 pm)
@@ -1177,8 +1159,8 @@ DESCRIPTION:Time: 1:00pm – 2:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1039334/2027/07/27
 END:VEVENT
 BEGIN:VEVENT
-UID:130-20270728-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:128-20270728-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -1186,8 +1168,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/07/28
 END:VEVENT
 BEGIN:VEVENT
-UID:131-20270729-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:129-20270729-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1195,8 +1177,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/07/29
 END:VEVENT
 BEGIN:VEVENT
-UID:132-20270803-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:130-20270803-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1204,8 +1186,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/08/03
 END:VEVENT
 BEGIN:VEVENT
-UID:133-20270805-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:131-20270805-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1213,8 +1195,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/08/05
 END:VEVENT
 BEGIN:VEVENT
-UID:134-20270810-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:132-20270810-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1222,8 +1204,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/08/10
 END:VEVENT
 BEGIN:VEVENT
-UID:135-20270811-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:133-20270811-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -1231,8 +1213,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/08/11
 END:VEVENT
 BEGIN:VEVENT
-UID:136-20270812-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:134-20270812-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1240,8 +1222,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/08/12
 END:VEVENT
 BEGIN:VEVENT
-UID:137-20270817-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:135-20270817-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1249,8 +1231,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/08/17
 END:VEVENT
 BEGIN:VEVENT
-UID:138-20270817-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:136-20270817-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Peds Faculty Promotion Office Hours (4:30pm – 6:00 pm)
@@ -1258,8 +1240,8 @@ DESCRIPTION:Time: 4:30pm – 6:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1038604/2027/08/17
 END:VEVENT
 BEGIN:VEVENT
-UID:139-20270819-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:137-20270819-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1267,8 +1249,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/08/19
 END:VEVENT
 BEGIN:VEVENT
-UID:140-20270819-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:138-20270819-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:Medical Education Research Office Hours (12:00pm – 1:00 pm)
@@ -1276,8 +1258,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/766328/2027/08/19
 END:VEVENT
 BEGIN:VEVENT
-UID:141-20270824-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:139-20270824-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1285,8 +1267,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/08/24
 END:VEVENT
 BEGIN:VEVENT
-UID:142-20270824-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:140-20270824-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Quality Improvement Coaching Office Hours (1:00pm – 2:00 pm)
@@ -1294,8 +1276,8 @@ DESCRIPTION:Time: 1:00pm – 2:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1039334/2027/08/24
 END:VEVENT
 BEGIN:VEVENT
-UID:143-20270825-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:141-20270825-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -1303,8 +1285,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/08/25
 END:VEVENT
 BEGIN:VEVENT
-UID:144-20270826-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:142-20270826-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1312,8 +1294,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/08/26
 END:VEVENT
 BEGIN:VEVENT
-UID:145-20270831-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:143-20270831-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1321,8 +1303,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/08/31
 END:VEVENT
 BEGIN:VEVENT
-UID:146-20270902-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:144-20270902-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1330,8 +1312,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/09/02
 END:VEVENT
 BEGIN:VEVENT
-UID:147-20270907-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:145-20270907-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Cybersecurity & Compliance Office Hour (12:00pm – 1:00 pm)
@@ -1339,8 +1321,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/751984/2027/09/07
 END:VEVENT
 BEGIN:VEVENT
-UID:148-20270907-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:146-20270907-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1348,8 +1330,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/09/07
 END:VEVENT
 BEGIN:VEVENT
-UID:149-20270908-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:147-20270908-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -1357,8 +1339,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/09/08
 END:VEVENT
 BEGIN:VEVENT
-UID:150-20270909-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:148-20270909-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1366,8 +1348,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/09/09
 END:VEVENT
 BEGIN:VEVENT
-UID:151-20270914-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:149-20270914-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1375,8 +1357,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/09/14
 END:VEVENT
 BEGIN:VEVENT
-UID:152-20270916-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:150-20270916-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1384,8 +1366,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/09/16
 END:VEVENT
 BEGIN:VEVENT
-UID:153-20270916-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:151-20270916-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Medical Education Research Office Hours (12:00pm – 1:00 pm)
@@ -1393,8 +1375,8 @@ DESCRIPTION:Time: 12:00pm – 1:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/766328/2027/09/16
 END:VEVENT
 BEGIN:VEVENT
-UID:154-20270921-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:152-20270921-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1402,8 +1384,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/09/21
 END:VEVENT
 BEGIN:VEVENT
-UID:155-20270922-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:153-20270922-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -1411,8 +1393,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/09/22
 END:VEVENT
 BEGIN:VEVENT
-UID:156-20270923-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:154-20270923-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1420,8 +1402,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/09/23
 END:VEVENT
 BEGIN:VEVENT
-UID:157-20270928-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:155-20270928-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1429,8 +1411,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/09/28
 END:VEVENT
 BEGIN:VEVENT
-UID:158-20270928-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:156-20270928-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:Quality Improvement Coaching Office Hours (1:00pm – 2:00 pm)
@@ -1438,8 +1420,8 @@ DESCRIPTION:Time: 1:00pm – 2:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/1039334/2027/09/28
 END:VEVENT
 BEGIN:VEVENT
-UID:159-20270930-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:157-20270930-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1447,8 +1429,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/09/30
 END:VEVENT
 BEGIN:VEVENT
-UID:160-20271005-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:158-20271005-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1456,8 +1438,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/10/05
 END:VEVENT
 BEGIN:VEVENT
-UID:161-20271006-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:159-20271006-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:IT Office Hour (HDB & Zoom) (3:00pm – 4:00 pm)
@@ -1465,8 +1447,8 @@ DESCRIPTION:Time: 3:00pm – 4:00 pm\nSource: internal\nMore info: https://intra
 URL:https://intranet.dellmed.utexas.edu/event/864130/2027/10/06
 END:VEVENT
 BEGIN:VEVENT
-UID:162-20271007-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:160-20271007-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1474,8 +1456,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/10/07
 END:VEVENT
 BEGIN:VEVENT
-UID:163-20271012-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:161-20271012-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1483,8 +1465,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/10/12
 END:VEVENT
 BEGIN:VEVENT
-UID:164-20271014-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:162-20271014-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)
@@ -1492,8 +1474,8 @@ DESCRIPTION:Time: 8:00am – 12:00 pm\nSource: internal\nMore info: https://intr
 URL:https://intranet.dellmed.utexas.edu/event/864131/2027/10/14
 END:VEVENT
 BEGIN:VEVENT
-UID:165-20271019-internal@dell-med-events
-DTSTAMP:20261209T201629Z
+UID:163-20271019-internal@dell-med-events
+DTSTAMP:20261210T221125Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:IT Office Hour (DPRI) (8:00am – 12:00 pm)

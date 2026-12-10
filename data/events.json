@@ -1,31 +1,11 @@
 {
-  "updated": "2026-12-09T20:16:29.513887+00:00",
+  "updated": "2026-12-10T22:11:25.345988+00:00",
   "counts": {
     "public": 1,
-    "internal": 165,
+    "internal": 163,
     "ut": 0
   },
   "events": [
-    {
-      "source": "internal",
-      "title": "DSPC Discovery and Investigation Seminar Series",
-      "url": "https://intranet.dellmed.utexas.edu/event/1026267/",
-      "start": "2026-12-09",
-      "time": "4:00pm – 5:00 pm",
-      "location": "",
-      "speaker": null,
-      "end": null
-    },
-    {
-      "source": "internal",
-      "title": "Office of Faculty Academic Affairs: Wednesday Office Hours",
-      "url": "https://intranet.dellmed.utexas.edu/event/739952/2026/12/09",
-      "start": "2026-12-09",
-      "time": "3:00pm – 4:00 pm",
-      "location": "",
-      "speaker": null,
-      "end": null
-    },
     {
       "source": "public",
       "title": "2026 Pediatric to Adult Cardio AI Conference: Digital Twins",
