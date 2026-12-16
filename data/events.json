@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T02:03:20.348482+00:00",
+  "updated": "2026-12-16T16:53:00.274858+00:00",
   "counts": {
     "public": 0,
     "internal": 158,
-    "ut": 1695
+    "ut": 1716
   },
   "events": [
     {
@@ -530,7 +530,7 @@
     },
     {
       "source": "ut",
-      "title": "University of Texas Women's Basketball vs Duke",
+      "title": "University of Texas Women's Basketball vs No. 16 Duke",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-basketball-vs-duke",
       "start": "2026-12-19",
       "location": "Las Vegas, Nev. , Michelob Ultra Arena"
@@ -600,7 +600,7 @@
     },
     {
       "source": "ut",
-      "title": "University of Texas Women's Basketball vs UCLA",
+      "title": "University of Texas Women's Basketball vs No. 10 UCLA",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-basketball-vs-ucla",
       "start": "2026-12-20",
       "location": "Las Vegas, Nev. , Michelob Ultra Arena"
@@ -2653,6 +2653,13 @@
     },
     {
       "source": "ut",
+      "title": "Populism Across Borders: Challenges to Democracy in the Americas",
+      "url": "https://calendar.utexas.edu/event/populism-across-borders-challenges-to-democracy-in-the-americas",
+      "start": "2027-01-14",
+      "location": "GWB 2.206 MPR Room, UT Austin, 2.206"
+    },
+    {
+      "source": "ut",
       "title": "Preparing for Your First Day of Teaching Open Office Hours",
       "url": "https://calendar.utexas.edu/event/preparing-for-your-first-day-of-teaching-open-office-hours",
       "start": "2027-01-14",
@@ -3318,6 +3325,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-01-22",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Fortlandia",
       "url": "https://calendar.utexas.edu/event/fortlandia-6277",
       "start": "2027-01-22",
@@ -3451,6 +3465,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-01-23",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Fortlandia",
       "url": "https://calendar.utexas.edu/event/fortlandia-6277",
       "start": "2027-01-23",
@@ -3549,6 +3570,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-01-24",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Fortlandia",
       "url": "https://calendar.utexas.edu/event/fortlandia-6277",
       "start": "2027-01-24",
@@ -3640,6 +3668,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-01-25",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Fortlandia",
       "url": "https://calendar.utexas.edu/event/fortlandia-6277",
       "start": "2027-01-25",
@@ -3714,6 +3749,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-01-26",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-01-26",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -3842,6 +3884,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-01-27",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Fortlandia",
       "url": "https://calendar.utexas.edu/event/fortlandia-6277",
       "start": "2027-01-27",
@@ -3919,6 +3968,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-01-28",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-01-28",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -4048,6 +4104,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-01-29",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-01-29",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -4208,6 +4271,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-01-30",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Fortlandia",
       "url": "https://calendar.utexas.edu/event/fortlandia-6277",
       "start": "2027-01-30",
@@ -4327,6 +4397,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-01-31",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Fortlandia",
       "url": "https://calendar.utexas.edu/event/fortlandia-6277",
       "start": "2027-01-31",
@@ -4408,6 +4485,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-01",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-01",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -4499,6 +4583,13 @@
       "url": "https://calendar.utexas.edu/event/consulting-for-social-impact",
       "start": "2027-02-02",
       "location": "Virtual"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-02",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -4624,6 +4715,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-03",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-03",
@@ -4715,6 +4813,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-04",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-04",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -4823,6 +4928,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-05",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-05",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -4952,6 +5064,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-06",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-06",
@@ -5050,6 +5169,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-07",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-07",
@@ -5127,6 +5253,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-08",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-08",
@@ -5201,6 +5334,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-09",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-09",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -5319,6 +5459,13 @@
     },
     {
       "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-10",
+      "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-10",
@@ -5417,6 +5564,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-11",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-11",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -5532,6 +5686,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-12",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-12",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -5651,6 +5812,13 @@
       "url": "https://calendar.utexas.edu/event/david-schaefer-live-at-the-cactus-cafe",
       "start": "2027-02-13",
       "location": "Cactus Cafe"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Folio Revisited",
+      "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
+      "start": "2027-02-13",
+      "location": "Visual Arts Center, Art Building (ART)"
     },
     {
       "source": "ut",
@@ -6327,7 +6495,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-19",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -6474,7 +6642,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-20",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -6593,7 +6761,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-21",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -6698,7 +6866,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-22",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -6761,7 +6929,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-23",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -6893,7 +7061,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-24",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -7029,7 +7197,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-25",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -7186,7 +7354,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-26",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -7347,7 +7515,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-27",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -7487,7 +7655,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-28",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -7620,7 +7788,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-03-01",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -7735,7 +7903,14 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Field Notes: How Coalitions Take Root and Grow",
+      "url": "https://calendar.utexas.edu/event/field-notes-how-coalitions-take-root-and-grow",
+      "start": "2027-03-02",
+      "location": "LBJ - SRH 3.122"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-03-02",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -7885,7 +8060,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-03-03",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -8004,7 +8179,7 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-03-04",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -8147,7 +8322,14 @@
     },
     {
       "source": "ut",
-      "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
+      "title": "Consulting Site Visit for Advanced Professional Degrees: Dallas",
+      "url": "https://calendar.utexas.edu/event/consulting-site-visit-for-advanced-professional-degrees-dallas",
+      "start": "2027-03-05",
+      "location": "Off-Campus"
+    },
+    {
+      "source": "ut",
+      "title": "Fieldwork Projects: Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-03-05",
       "location": "Visual Arts Center, Art Building (ART), Visual Arts Center"
@@ -8172,6 +8354,13 @@
       "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
       "start": "2027-03-05",
       "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
+    },
+    {
+      "source": "ut",
+      "title": "Learn to Use Interstride to Tackle Your Job Search",
+      "url": "https://calendar.utexas.edu/event/learn-to-use-interstride-to-tackle-your-job-search",
+      "start": "2027-03-05",
+      "location": "Virtual"
     },
     {
       "source": "ut",
@@ -8413,20 +8602,6 @@
     },
     {
       "source": "ut",
-      "title": "University of Texas Men's Swimming and Diving vs NCAA Zone D Diving",
-      "url": "https://calendar.utexas.edu/event/university-of-texas-mens-swimming-and-diving-vs-ncaa-zone-d-diving-7685",
-      "start": "2027-03-08",
-      "location": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
-    },
-    {
-      "source": "ut",
-      "title": "University of Texas Women's Swimming and Diving vs NCAA Zone D Diving",
-      "url": "https://calendar.utexas.edu/event/university-of-texas-womens-swimming-and-diving-vs-ncaa-zone-d-diving-349",
-      "start": "2027-03-08",
-      "location": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
-    },
-    {
-      "source": "ut",
       "title": "Comics and Zines: Staff Picks from the Benson Collection",
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-03-09",
@@ -8500,6 +8675,20 @@
     },
     {
       "source": "ut",
+      "title": "Wind Symphony",
+      "url": "https://calendar.utexas.edu/event/wind-symphony-3276",
+      "start": "2027-03-09",
+      "location": "Bates Recital Hall, Music Building (MRH), Bates Recital Hall"
+    },
+    {
+      "source": "ut",
+      "title": "Alternative Improvisation Music Ensemble",
+      "url": "https://calendar.utexas.edu/event/alternative-improvisation-music-ensemble-2959",
+      "start": "2027-03-10",
+      "location": "McCullough Theatre, Performing Arts Center (PAC), Recital Studio"
+    },
+    {
+      "source": "ut",
       "title": "Assembly Committee Meetings",
       "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
       "start": "2027-03-10",
@@ -8569,6 +8758,13 @@
     },
     {
       "source": "ut",
+      "title": "Nonprofit Job Search Working Group",
+      "url": "https://calendar.utexas.edu/event/nonprofit-job-search-working-group",
+      "start": "2027-03-10",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classroom C"
+    },
+    {
+      "source": "ut",
       "title": "SMART Recovery",
       "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
       "start": "2027-03-10",
@@ -8587,6 +8783,13 @@
       "url": "https://calendar.utexas.edu/event/st-davids-chpr-25th-annual-conference",
       "start": "2027-03-10",
       "location": "Thompson Conference Center"
+    },
+    {
+      "source": "ut",
+      "title": "Sunset Reset",
+      "url": "https://calendar.utexas.edu/event/sunset-reset-7862",
+      "start": "2027-03-10",
+      "location": "Skyspace, Student Activity Center (SAC), William C. Powers, Jr. Student Activity Center, Third floor, Rooftop Garden"
     },
     {
       "source": "ut",
@@ -8614,6 +8817,13 @@
       "title": "Yoga Through the Seasons: Blossoming Into Spring Silent Mindfulness Retreat",
       "url": "https://calendar.utexas.edu/event/yoga-through-the-seasons-blossoming-into-spring-silent-mindfulness-retreat",
       "start": "2027-03-10",
+      "location": null
+    },
+    {
+      "source": "ut",
+      "title": "BCG Case Interview Prep Session",
+      "url": "https://calendar.utexas.edu/event/bcg-case-interview-prep-session",
+      "start": "2027-03-11",
       "location": null
     },
     {
@@ -8677,6 +8887,13 @@
     },
     {
       "source": "ut",
+      "title": "Speak to Impact: Crafting Stories That Move and Motivate",
+      "url": "https://calendar.utexas.edu/event/speak-to-impact-crafting-stories-that-move-and-motivate-128",
+      "start": "2027-03-11",
+      "location": "SRH 3.B10"
+    },
+    {
+      "source": "ut",
       "title": "Spring Graduate Course - Battery Systems Engineering",
       "url": "https://calendar.utexas.edu/event/spring-graduate-course-battery-systems-engineering",
       "start": "2027-03-11",
@@ -8691,10 +8908,24 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Men's Swimming and Diving vs NCAA Zone D Diving",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-mens-swimming-and-diving-vs-ncaa-zone-d-diving-7685",
+      "start": "2027-03-11",
+      "location": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Golf vs Nanea Cup",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-golf-vs-nanea-cup",
       "start": "2027-03-11",
       "location": "Kailua-Kona, Hawaii"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Women's Swimming and Diving vs NCAA Zone D Diving",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-womens-swimming-and-diving-vs-ncaa-zone-d-diving-349",
+      "start": "2027-03-11",
+      "location": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
       "source": "ut",
@@ -9419,6 +9650,13 @@
     },
     {
       "source": "ut",
+      "title": "Nonprofit Job Search Working Group",
+      "url": "https://calendar.utexas.edu/event/nonprofit-job-search-working-group-593",
+      "start": "2027-03-24",
+      "location": "Virtual"
+    },
+    {
+      "source": "ut",
       "title": "SMART Recovery",
       "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
       "start": "2027-03-24",
@@ -9862,6 +10100,13 @@
     },
     {
       "source": "ut",
+      "title": "International Grad Student Alumni Panel",
+      "url": "https://calendar.utexas.edu/event/international-grad-student-alumni-panel",
+      "start": "2027-04-02",
+      "location": "Virtual"
+    },
+    {
+      "source": "ut",
       "title": "Longhorn Recovery Circle",
       "url": "https://calendar.utexas.edu/event/longhorn-recovery-circle-1410",
       "start": "2027-04-02",
@@ -10266,6 +10511,13 @@
     },
     {
       "source": "ut",
+      "title": "Amazon Site Visit",
+      "url": "https://calendar.utexas.edu/event/amazon-site-visit",
+      "start": "2027-04-09",
+      "location": "Off-Campus"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-04-09",
@@ -10556,6 +10808,13 @@
     },
     {
       "source": "ut",
+      "title": "Nonprofit Job Search Working Group",
+      "url": "https://calendar.utexas.edu/event/nonprofit-job-search-working-group",
+      "start": "2027-04-14",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classroom C"
+    },
+    {
+      "source": "ut",
       "title": "SMART Recovery",
       "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
       "start": "2027-04-14",
@@ -10629,6 +10888,13 @@
       "url": "https://calendar.utexas.edu/event/spring-graduate-course-battery-systems-engineering",
       "start": "2027-04-15",
       "location": null
+    },
+    {
+      "source": "ut",
+      "title": "Dell Technologies Site Visit",
+      "url": "https://calendar.utexas.edu/event/dell-technologies-site-visit",
+      "start": "2027-04-16",
+      "location": "Off-Campus"
     },
     {
       "source": "ut",
@@ -10946,6 +11212,13 @@
       "location": "",
       "speaker": null,
       "end": null
+    },
+    {
+      "source": "ut",
+      "title": "Nonprofit Job Search Working Group",
+      "url": "https://calendar.utexas.edu/event/nonprofit-job-search-working-group-8873",
+      "start": "2027-04-21",
+      "location": "Off-Campus"
     },
     {
       "source": "ut",
@@ -12670,87 +12943,10 @@
     },
     {
       "source": "ut",
-      "title": "2027 Texas Conference on Digital Libraries",
-      "url": "https://calendar.utexas.edu/event/2027-texas-conference-on-digital-libraries",
-      "start": "2027-05-26",
-      "location": "Commons Conference Center"
-    },
-    {
-      "source": "ut",
-      "title": "Assembly Committee Meetings",
-      "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
-      "start": "2027-05-26",
-      "location": "WCP 2.302"
-    },
-    {
-      "source": "ut",
-      "title": "Cannabis Recovery",
-      "url": "https://calendar.utexas.edu/event/cannabis-recovery-5606",
-      "start": "2027-05-26",
-      "location": "Center for Students in Recovery, WCP 2.112"
-    },
-    {
-      "source": "ut",
-      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
-      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
-      "start": "2027-05-26",
-      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
-    },
-    {
-      "source": "ut",
       "title": "Harry Potter and the Cursed Child",
       "url": "https://calendar.utexas.edu/event/harry-potter-and-the-cursed-child",
       "start": "2027-05-26",
       "location": "Bass Concert Hall, Performing Arts Center (PAC)"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-05-26",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "Spring Graduate Course - Battery Systems Engineering",
-      "url": "https://calendar.utexas.edu/event/spring-graduate-course-battery-systems-engineering",
-      "start": "2027-05-26",
-      "location": null
-    },
-    {
-      "source": "ut",
-      "title": "University of Texas Women's Golf vs NCAA Championship Match Play",
-      "url": "https://calendar.utexas.edu/event/university-of-texas-womens-golf-vs-ncaa-championship-match-play-1243",
-      "start": "2027-05-26",
-      "location": "Carlsbad, Calif."
-    },
-    {
-      "source": "ut",
-      "title": "2027 Texas Conference on Digital Libraries",
-      "url": "https://calendar.utexas.edu/event/2027-texas-conference-on-digital-libraries",
-      "start": "2027-05-27",
-      "location": "Commons Conference Center"
-    },
-    {
-      "source": "ut",
-      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
-      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
-      "start": "2027-05-27",
-      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
-    },
-    {
-      "source": "ut",
-      "title": "Harry Potter and the Cursed Child",
-      "url": "https://calendar.utexas.edu/event/harry-potter-and-the-cursed-child",
-      "start": "2027-05-27",
-      "location": "Bass Concert Hall, Performing Arts Center (PAC)"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-05-27",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
     },
     {
       "source": "internal",
@@ -12761,55 +12957,6 @@
       "location": "",
       "speaker": null,
       "end": null
-    },
-    {
-      "source": "ut",
-      "title": "SMART Recovery",
-      "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
-      "start": "2027-05-27",
-      "location": "Center for Students in Recovery, WCP 2.112"
-    },
-    {
-      "source": "ut",
-      "title": "Spring Graduate Course - Battery Systems Engineering",
-      "url": "https://calendar.utexas.edu/event/spring-graduate-course-battery-systems-engineering",
-      "start": "2027-05-27",
-      "location": null
-    },
-    {
-      "source": "ut",
-      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
-      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
-      "start": "2027-05-28",
-      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
-    },
-    {
-      "source": "ut",
-      "title": "Harry Potter and the Cursed Child",
-      "url": "https://calendar.utexas.edu/event/harry-potter-and-the-cursed-child",
-      "start": "2027-05-28",
-      "location": "Bass Concert Hall, Performing Arts Center (PAC)"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-05-28",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "University of Texas Men's Golf vs NCAA Championship Stroke Play",
-      "url": "https://calendar.utexas.edu/event/university-of-texas-mens-golf-vs-ncaa-championship-stroke-play-5383",
-      "start": "2027-05-28",
-      "location": "Carlsbad, California"
-    },
-    {
-      "source": "ut",
-      "title": "University of Texas Rowing vs NCAA Championship",
-      "url": "https://calendar.utexas.edu/event/university-of-texas-rowing-vs-ncaa-championship-7286",
-      "start": "2027-05-28",
-      "location": "Sarasota, Fla."
     },
     {
       "source": "internal",
