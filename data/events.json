@@ -1,153 +1,11 @@
 {
-  "updated": "2026-12-15T01:01:08.318028+00:00",
+  "updated": "2026-12-16T02:03:20.348482+00:00",
   "counts": {
     "public": 0,
-    "internal": 161,
-    "ut": 1686
+    "internal": 158,
+    "ut": 1695
   },
   "events": [
-    {
-      "source": "ut",
-      "title": "Adraint Bereal: As It Appears",
-      "url": "https://calendar.utexas.edu/event/adraint-bereal-as-it-appears-6538",
-      "start": "2026-12-15",
-      "location": "Visual Arts Center, Art Building (ART)"
-    },
-    {
-      "source": "ut",
-      "title": "Apply: Spring ESL Classes",
-      "url": "https://calendar.utexas.edu/event/apply-spring-esl-classes-3270",
-      "start": "2026-12-15",
-      "location": "Texas Global (N24)"
-    },
-    {
-      "source": "ut",
-      "title": "Cactus Cafe&#039\\;s Holiday Pop-Up: Prickly &amp\\; Bright",
-      "url": "https://calendar.utexas.edu/event/cactus-cafe039s-holiday-pop-up-prickly-amp-bright",
-      "start": "2026-12-15",
-      "location": "Cactus Cafe"
-    },
-    {
-      "source": "ut",
-      "title": "Career Storytelling Workshop",
-      "url": "https://calendar.utexas.edu/event/career-storytelling-workshop",
-      "start": "2026-12-15",
-      "location": "Peter T. Flawn Academic Center (FAC) 2.134 Conference Room"
-    },
-    {
-      "source": "ut",
-      "title": "Christian Faculty and Staff Network",
-      "url": "https://calendar.utexas.edu/event/christian-faculty-and-staff-network-4823",
-      "start": "2026-12-15",
-      "location": null
-    },
-    {
-      "source": "ut",
-      "title": "Comics and Zines: Staff Picks from the Benson Collection",
-      "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
-      "start": "2026-12-15",
-      "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
-    },
-    {
-      "source": "ut",
-      "title": "Experimental Seeing: Russell Lee’s Pedagogical Legacy",
-      "url": "https://calendar.utexas.edu/event/experimental-seeing-russell-lees-pedagogical-legacy-2240",
-      "start": "2026-12-15",
-      "location": "Visual Arts Center, Art Building (ART)"
-    },
-    {
-      "source": "ut",
-      "title": "Fieldwork Projects: Constructed Realities: A Slice of Time-Art Through Student Visions",
-      "url": "https://calendar.utexas.edu/event/fieldwork-projects-constructed-realities-a-slice-of-time-art-through-student-visions-1654",
-      "start": "2026-12-15",
-      "location": "Visual Arts Center, Art Building (ART)"
-    },
-    {
-      "source": "ut",
-      "title": "Fortlandia",
-      "url": "https://calendar.utexas.edu/event/fortlandia-6277",
-      "start": "2026-12-15",
-      "location": "Lady Bird Johnson Wildflower Center"
-    },
-    {
-      "source": "ut",
-      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
-      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
-      "start": "2026-12-15",
-      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
-    },
-    {
-      "source": "ut",
-      "title": "How to Grow the Cowpea: Survival Strategies from the U.S. South",
-      "url": "https://calendar.utexas.edu/event/how-to-grow-the-cowpea-survival-strategies-from-the-ussouth-4729",
-      "start": "2026-12-15",
-      "location": "Visual Arts Center, Art Building (ART)"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2026-12-15",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "internal",
-      "title": "IT Office Hour (DPRI)",
-      "url": "https://intranet.dellmed.utexas.edu/event/864131/2026/12/15",
-      "start": "2026-12-15",
-      "time": "8:00am – 12:00 pm",
-      "location": "",
-      "speaker": null,
-      "end": null
-    },
-    {
-      "source": "ut",
-      "title": "Openminds NextGen 2027 Applications are OPEN!",
-      "url": "https://calendar.utexas.edu/event/openminds-nextgen-2027-applications-are-open",
-      "start": "2026-12-15",
-      "location": null
-    },
-    {
-      "source": "internal",
-      "title": "Peds Faculty Promotion Office Hours",
-      "url": "https://intranet.dellmed.utexas.edu/event/1038604/2026/12/15",
-      "start": "2026-12-15",
-      "time": "4:30pm – 6:00 pm",
-      "location": "",
-      "speaker": null,
-      "end": null
-    },
-    {
-      "source": "ut",
-      "title": "TAMALES",
-      "url": "https://calendar.utexas.edu/event/tamales",
-      "start": "2026-12-15",
-      "location": null
-    },
-    {
-      "source": "ut",
-      "title": "TAMALES - Texas Assistive Technology Makers Alliance",
-      "url": "https://calendar.utexas.edu/event/tamales-texas-assistive-technology-makers-alliance",
-      "start": "2026-12-15",
-      "location": null
-    },
-    {
-      "source": "internal",
-      "title": "Talent Acquisition Office Hours",
-      "url": "https://intranet.dellmed.utexas.edu/event/1017682/2026/12/15",
-      "start": "2026-12-15",
-      "time": "11:00am – 12:00 pm",
-      "location": "",
-      "speaker": null,
-      "end": null
-    },
-    {
-      "source": "ut",
-      "title": "UTNY Information Session",
-      "url": "https://calendar.utexas.edu/event/utny-information-session-993",
-      "start": "2026-12-15",
-      "location": null
-    },
     {
       "source": "ut",
       "title": "Adraint Bereal: As It Appears",
@@ -2174,6 +2032,13 @@
     },
     {
       "source": "ut",
+      "title": "Preparing for Your First Day of Teaching Open Office Hours",
+      "url": "https://calendar.utexas.edu/event/preparing-for-your-first-day-of-teaching-open-office-hours",
+      "start": "2027-01-07",
+      "location": "Virtual"
+    },
+    {
+      "source": "ut",
       "title": "SMART Recovery",
       "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
       "start": "2027-01-07",
@@ -2269,6 +2134,13 @@
       "url": "https://calendar.utexas.edu/event/openminds-nextgen-2027-applications-are-open",
       "start": "2027-01-08",
       "location": null
+    },
+    {
+      "source": "ut",
+      "title": "Preparing for Your First Day of Teaching Open Office Hours",
+      "url": "https://calendar.utexas.edu/event/preparing-for-your-first-day-of-teaching-open-office-hours",
+      "start": "2027-01-08",
+      "location": "Virtual"
     },
     {
       "source": "ut",
@@ -2680,6 +2552,13 @@
     },
     {
       "source": "ut",
+      "title": "Preparing for Your First Day of Teaching Open Office Hours",
+      "url": "https://calendar.utexas.edu/event/preparing-for-your-first-day-of-teaching-open-office-hours",
+      "start": "2027-01-13",
+      "location": "Virtual"
+    },
+    {
+      "source": "ut",
       "title": "TAMALES: Texas Assistive Technology Makers Alliance",
       "url": "https://calendar.utexas.edu/event/tamales-texas-assistive-technology-makers-alliance-8681",
       "start": "2027-01-13",
@@ -2719,6 +2598,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-01-14",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Designing Effective Lessons",
+      "url": "https://calendar.utexas.edu/event/designing-effective-lessons",
+      "start": "2027-01-14",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classrooms ABC"
     },
     {
       "source": "ut",
@@ -2764,6 +2650,13 @@
       "url": "https://calendar.utexas.edu/event/introduction-to-ut-sage",
       "start": "2027-01-14",
       "location": null
+    },
+    {
+      "source": "ut",
+      "title": "Preparing for Your First Day of Teaching Open Office Hours",
+      "url": "https://calendar.utexas.edu/event/preparing-for-your-first-day-of-teaching-open-office-hours",
+      "start": "2027-01-14",
+      "location": "Virtual"
     },
     {
       "source": "ut",
@@ -3228,6 +3121,13 @@
       "url": "https://calendar.utexas.edu/event/dr-maria-repnikova-book-talk",
       "start": "2027-01-20",
       "location": "LBJ School of Public Affairs, Bass Lecture Hall, SRH 3.122"
+    },
+    {
+      "source": "ut",
+      "title": "Facilitating Meaningful Discussions",
+      "url": "https://calendar.utexas.edu/event/facilitating-meaningful-discussions",
+      "start": "2027-01-20",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classroom C"
     },
     {
       "source": "ut",
@@ -3824,6 +3724,13 @@
     },
     {
       "source": "ut",
+      "title": "Giving Good Feedback",
+      "url": "https://calendar.utexas.edu/event/giving-good-feedback",
+      "start": "2027-01-26",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classroom C"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-01-26",
@@ -4071,6 +3978,13 @@
       "url": "https://calendar.utexas.edu/event/phantom-of-the-opera",
       "start": "2027-01-28",
       "location": "Bass Concert Hall, Performing Arts Center (PAC)"
+    },
+    {
+      "source": "ut",
+      "title": "Resume Workshop",
+      "url": "https://calendar.utexas.edu/event/resume-workshop-4061",
+      "start": "2027-01-28",
+      "location": "Virtual"
     },
     {
       "source": "ut",
@@ -4578,6 +4492,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-02",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Consulting for Social Impact",
+      "url": "https://calendar.utexas.edu/event/consulting-for-social-impact",
+      "start": "2027-02-02",
+      "location": "Virtual"
     },
     {
       "source": "ut",
@@ -5213,6 +5134,13 @@
     },
     {
       "source": "ut",
+      "title": "Grading for Clarity and Fairness",
+      "url": "https://calendar.utexas.edu/event/grading-for-clarity-and-fairness",
+      "start": "2027-02-08",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classroom C"
+    },
+    {
+      "source": "ut",
       "title": "How to Grow the Cowpea: Survival Strategies from the U.S. South",
       "url": "https://calendar.utexas.edu/event/how-to-grow-the-cowpea-survival-strategies-from-the-ussouth-4729",
       "start": "2027-02-08",
@@ -5422,6 +5350,13 @@
     },
     {
       "source": "ut",
+      "title": "Nonprofit Job Search Working Group",
+      "url": "https://calendar.utexas.edu/event/nonprofit-job-search-working-group",
+      "start": "2027-02-10",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classroom C"
+    },
+    {
+      "source": "ut",
       "title": "SMART Recovery",
       "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
       "start": "2027-02-10",
@@ -5625,6 +5560,13 @@
       "url": "https://calendar.utexas.edu/event/longhorn-recovery-circle-1410",
       "start": "2027-02-12",
       "location": "Center for Students in Recovery, WCP 2.112"
+    },
+    {
+      "source": "ut",
+      "title": "Portfolio Building Workshop with Expedia Group",
+      "url": "https://calendar.utexas.edu/event/portfolio-building-workshop-with-expedia-group",
+      "start": "2027-02-12",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classrooms ABC"
     },
     {
       "source": "ut",
@@ -6190,6 +6132,13 @@
     },
     {
       "source": "ut",
+      "title": "Telling Your Research Story",
+      "url": "https://calendar.utexas.edu/event/telling-your-research-story",
+      "start": "2027-02-17",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classrooms ABC"
+    },
+    {
+      "source": "ut",
       "title": "Thriving Together: Virtual Therapeutic Group For Emerging Professionals in Higher Education (start date)",
       "url": "https://calendar.utexas.edu/event/thriving-together-virtual-therapeutic-group-for-emerging-professionals-in-higher-education-start-date",
       "start": "2027-02-17",
@@ -6417,6 +6366,13 @@
       "url": "https://calendar.utexas.edu/event/longhorn-recovery-circle-1410",
       "start": "2027-02-19",
       "location": "Center for Students in Recovery, WCP 2.112"
+    },
+    {
+      "source": "ut",
+      "title": "Microsoft Site Visit &amp\\; Technical Interview Workshop",
+      "url": "https://calendar.utexas.edu/event/microsoft-site-visit-amp-technical-interview-workshop",
+      "start": "2027-02-19",
+      "location": "Off-Campus"
     },
     {
       "source": "ut",
@@ -6989,6 +6945,20 @@
     },
     {
       "source": "ut",
+      "title": "Nonprofit Job Search Working Group",
+      "url": "https://calendar.utexas.edu/event/nonprofit-job-search-working-group-593",
+      "start": "2027-02-24",
+      "location": "Virtual"
+    },
+    {
+      "source": "ut",
+      "title": "Qualitative Research Night",
+      "url": "https://calendar.utexas.edu/event/qualitative-research-night",
+      "start": "2027-02-24",
+      "location": "Patton Hall (RLP)"
+    },
+    {
+      "source": "ut",
       "title": "SMART Recovery",
       "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
       "start": "2027-02-24",
@@ -7209,6 +7179,13 @@
     },
     {
       "source": "ut",
+      "title": "Data Storytelling and Visualization (Library Research)",
+      "url": "https://calendar.utexas.edu/event/data-storytelling-and-visualization-library-research",
+      "start": "2027-02-26",
+      "location": "Perry-Castañeda Library (PCL)"
+    },
+    {
+      "source": "ut",
       "title": "Fieldwork Projects: Teaching and Instructional Sites in Art Education:  Art to the People",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-teaching-ampamp-instructional-sites-in-art-education-art-to-the-people",
       "start": "2027-02-26",
@@ -7262,6 +7239,13 @@
       "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
       "start": "2027-02-26",
       "location": "Center for Students in Recovery, WCP 2.112"
+    },
+    {
+      "source": "ut",
+      "title": "Site Visit: Texas Advanced Computing Center",
+      "url": "https://calendar.utexas.edu/event/site-visit-texas-advanced-computing-center",
+      "start": "2027-02-26",
+      "location": "Off-Campus"
     },
     {
       "source": "ut",
@@ -7849,6 +7833,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-golf-vs-darius-rucker-intercollegiate-636",
       "start": "2027-03-02",
       "location": "Hilton Head, S.C."
+    },
+    {
+      "source": "ut",
+      "title": "Writing Your Research Pitch (with UWC)",
+      "url": "https://calendar.utexas.edu/event/writing-your-research-pitch-with-uwc",
+      "start": "2027-03-02",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classrooms ABC"
     },
     {
       "source": "ut",
@@ -8443,6 +8434,13 @@
     },
     {
       "source": "ut",
+      "title": "EQUINOX (2027)",
+      "url": "https://calendar.utexas.edu/event/equinox-2027",
+      "start": "2027-03-09",
+      "location": "B. Iden Payne Theatre, F. Loren Winship Drama Building (WIN), B. Iden Payne Theatre"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-03-09",
@@ -8540,6 +8538,13 @@
     },
     {
       "source": "ut",
+      "title": "EQUINOX (2027)",
+      "url": "https://calendar.utexas.edu/event/equinox-2027",
+      "start": "2027-03-10",
+      "location": "B. Iden Payne Theatre, F. Loren Winship Drama Building (WIN), B. Iden Payne Theatre"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-03-10",
@@ -8620,6 +8625,13 @@
     },
     {
       "source": "ut",
+      "title": "EQUINOX (2027)",
+      "url": "https://calendar.utexas.edu/event/equinox-2027",
+      "start": "2027-03-11",
+      "location": "B. Iden Payne Theatre, F. Loren Winship Drama Building (WIN), B. Iden Payne Theatre"
+    },
+    {
+      "source": "ut",
       "title": "Gemeinschaft of the Nonhuman: Spinoza in the Weimar Democratic Crisis",
       "url": "https://calendar.utexas.edu/event/tbd-5653",
       "start": "2027-03-11",
@@ -8697,6 +8709,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-03-12",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "EQUINOX (2027)",
+      "url": "https://calendar.utexas.edu/event/equinox-2027",
+      "start": "2027-03-12",
+      "location": "B. Iden Payne Theatre, F. Loren Winship Drama Building (WIN), B. Iden Payne Theatre"
     },
     {
       "source": "ut",
@@ -12773,10 +12792,24 @@
     },
     {
       "source": "ut",
+      "title": "Hullabaloo Hooray: The History of Texas Spirit",
+      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
+      "start": "2027-05-28",
+      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Men's Golf vs NCAA Championship Stroke Play",
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-golf-vs-ncaa-championship-stroke-play-5383",
       "start": "2027-05-28",
       "location": "Carlsbad, California"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Rowing vs NCAA Championship",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-rowing-vs-ncaa-championship-7286",
+      "start": "2027-05-28",
+      "location": "Sarasota, Fla."
     },
     {
       "source": "internal",
