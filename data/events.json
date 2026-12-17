@@ -1,161 +1,11 @@
 {
-  "updated": "2026-12-16T23:52:41.460110+00:00",
+  "updated": "2026-12-17T12:39:50.331278+00:00",
   "counts": {
     "public": 0,
-    "internal": 158,
-    "ut": 1716
+    "internal": 157,
+    "ut": 1725
   },
   "events": [
-    {
-      "source": "ut",
-      "title": "Adraint Bereal: As It Appears",
-      "url": "https://calendar.utexas.edu/event/adraint-bereal-as-it-appears-6538",
-      "start": "2026-12-16",
-      "location": "Visual Arts Center, Art Building (ART)"
-    },
-    {
-      "source": "ut",
-      "title": "Apply: Spring ESL Classes",
-      "url": "https://calendar.utexas.edu/event/apply-spring-esl-classes-3270",
-      "start": "2026-12-16",
-      "location": "Texas Global (N24)"
-    },
-    {
-      "source": "ut",
-      "title": "Assembly Committee Meetings",
-      "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
-      "start": "2026-12-16",
-      "location": "WCP 2.302"
-    },
-    {
-      "source": "ut",
-      "title": "Cactus Cafe&#039\\;s Holiday Pop-Up: Prickly &amp\\; Bright",
-      "url": "https://calendar.utexas.edu/event/cactus-cafe039s-holiday-pop-up-prickly-amp-bright",
-      "start": "2026-12-16",
-      "location": "Cactus Cafe"
-    },
-    {
-      "source": "ut",
-      "title": "Campus Open Recovery",
-      "url": "https://calendar.utexas.edu/event/campus-open-recovery",
-      "start": "2026-12-16",
-      "location": "Center for Students in Recovery, WCP 2.112"
-    },
-    {
-      "source": "ut",
-      "title": "Cannabis Recovery",
-      "url": "https://calendar.utexas.edu/event/cannabis-recovery-5606",
-      "start": "2026-12-16",
-      "location": "Center for Students in Recovery, WCP 2.112"
-    },
-    {
-      "source": "ut",
-      "title": "Career Storytelling Workshop",
-      "url": "https://calendar.utexas.edu/event/career-storytelling-workshop",
-      "start": "2026-12-16",
-      "location": "Peter T. Flawn Academic Center (FAC) 2.134 Conference Room"
-    },
-    {
-      "source": "ut",
-      "title": "Comics and Zines: Staff Picks from the Benson Collection",
-      "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
-      "start": "2026-12-16",
-      "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
-    },
-    {
-      "source": "ut",
-      "title": "Executive Committee Meeting",
-      "url": "https://calendar.utexas.edu/event/executive-committee-meeting",
-      "start": "2026-12-16",
-      "location": "NUR 5.174"
-    },
-    {
-      "source": "ut",
-      "title": "Experimental Seeing: Russell Lee’s Pedagogical Legacy",
-      "url": "https://calendar.utexas.edu/event/experimental-seeing-russell-lees-pedagogical-legacy-2240",
-      "start": "2026-12-16",
-      "location": "Visual Arts Center, Art Building (ART)"
-    },
-    {
-      "source": "ut",
-      "title": "Fall 2027 Admissions Overview and Q&amp\\;A",
-      "url": "https://calendar.utexas.edu/event/fall-2027-admissions-overview-and-qampa",
-      "start": "2026-12-16",
-      "location": null
-    },
-    {
-      "source": "ut",
-      "title": "Fieldwork Projects: Constructed Realities: A Slice of Time-Art Through Student Visions",
-      "url": "https://calendar.utexas.edu/event/fieldwork-projects-constructed-realities-a-slice-of-time-art-through-student-visions-1654",
-      "start": "2026-12-16",
-      "location": "Visual Arts Center, Art Building (ART)"
-    },
-    {
-      "source": "ut",
-      "title": "Fortlandia",
-      "url": "https://calendar.utexas.edu/event/fortlandia-6277",
-      "start": "2026-12-16",
-      "location": "Lady Bird Johnson Wildflower Center"
-    },
-    {
-      "source": "ut",
-      "title": "GSC Monthly Meeting",
-      "url": "https://calendar.utexas.edu/event/gsc-monthly-meeting",
-      "start": "2026-12-16",
-      "location": "NUR 4.180"
-    },
-    {
-      "source": "ut",
-      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
-      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
-      "start": "2026-12-16",
-      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
-    },
-    {
-      "source": "ut",
-      "title": "How to Grow the Cowpea: Survival Strategies from the U.S. South",
-      "url": "https://calendar.utexas.edu/event/how-to-grow-the-cowpea-survival-strategies-from-the-ussouth-4729",
-      "start": "2026-12-16",
-      "location": "Visual Arts Center, Art Building (ART)"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2026-12-16",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "internal",
-      "title": "IT Office Hour (HDB & Zoom)",
-      "url": "https://intranet.dellmed.utexas.edu/event/864130/2026/12/16",
-      "start": "2026-12-16",
-      "time": "3:00pm – 4:00 pm",
-      "location": "",
-      "speaker": null,
-      "end": null
-    },
-    {
-      "source": "ut",
-      "title": "M.F.A. in Design Info Session",
-      "url": "https://calendar.utexas.edu/event/mfa-in-design-info-session-4506",
-      "start": "2026-12-16",
-      "location": ", Online"
-    },
-    {
-      "source": "ut",
-      "title": "Openminds NextGen 2027 Applications are OPEN!",
-      "url": "https://calendar.utexas.edu/event/openminds-nextgen-2027-applications-are-open",
-      "start": "2026-12-16",
-      "location": null
-    },
-    {
-      "source": "ut",
-      "title": "University of Texas Women's Basketball vs Little Rock",
-      "url": "https://calendar.utexas.edu/event/university-of-texas-womens-basketball-vs-little-rock",
-      "start": "2026-12-16",
-      "location": "Austin, Texas, Moody Center"
-    },
     {
       "source": "ut",
       "title": "AI Ideas: Drop-in Hours",
@@ -3731,17 +3581,17 @@
     },
     {
       "source": "ut",
+      "title": "Canceled: Carlos Enrique Santelli\\, tenor &amp\\;amp\\; Rick Rowley\\, piano",
+      "url": "https://calendar.utexas.edu/event/carlos-enrique-santelli-tenor-ampamp-rick-rowley-piano",
+      "start": "2027-01-26",
+      "location": "Bates Recital Hall, Music Building (MRH), Bates Recital Hall"
+    },
+    {
+      "source": "ut",
       "title": "Career Storytelling Workshop",
       "url": "https://calendar.utexas.edu/event/career-storytelling-workshop",
       "start": "2027-01-26",
       "location": "Peter T. Flawn Academic Center (FAC) 2.134 Conference Room"
-    },
-    {
-      "source": "ut",
-      "title": "Carlos Enrique Santelli\\, tenor &amp\\;amp\\; Rick Rowley\\, piano",
-      "url": "https://calendar.utexas.edu/event/carlos-enrique-santelli-tenor-ampamp-rick-rowley-piano",
-      "start": "2027-01-26",
-      "location": "Bates Recital Hall, Music Building (MRH), Bates Recital Hall"
     },
     {
       "source": "ut",
@@ -3982,6 +3832,13 @@
       "url": "https://calendar.utexas.edu/event/fortlandia-6277",
       "start": "2027-01-28",
       "location": "Lady Bird Johnson Wildflower Center"
+    },
+    {
+      "source": "ut",
+      "title": "Future-Proofing Your Career: Taking Control in Uncertain Times (Strategies for Early Career Scientists)",
+      "url": "https://calendar.utexas.edu/event/future-proofing-your-career-taking-control-in-uncertain-times-strategies-for-early-career-scientists",
+      "start": "2027-01-28",
+      "location": "Virtual"
     },
     {
       "source": "ut",
@@ -4338,6 +4195,13 @@
       "url": "https://calendar.utexas.edu/event/terrence-mcnally-festival",
       "start": "2027-01-30",
       "location": "McCullough Theatre, Performing Arts Center (PAC)"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Baseball vs Alumni Game",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-baseball-vs-alumni-game",
+      "start": "2027-01-30",
+      "location": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
       "source": "ut",
@@ -4795,6 +4659,13 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Men's Tennis vs Texas A&M - Corpus Christi",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-mens-tennis-vs-texas-am-corpus-christi-1204",
+      "start": "2027-02-03",
+      "location": "Austin, Texas, Texas Tennis Center"
+    },
+    {
+      "source": "ut",
       "title": "Adraint Bereal: As It Appears",
       "url": "https://calendar.utexas.edu/event/adraint-bereal-as-it-appears-6538",
       "start": "2027-02-04",
@@ -5117,13 +4988,6 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-golf-at-amer-ari-invitational-5966",
       "start": "2027-02-06",
       "location": "Waimea, Hawaii"
-    },
-    {
-      "source": "ut",
-      "title": "University of Texas Men's Tennis vs Texas A&M - Corpus Christi",
-      "url": "https://calendar.utexas.edu/event/university-of-texas-mens-tennis-vs-texas-am-corpus-christi-1204",
-      "start": "2027-02-06",
-      "location": "Austin, Texas, Texas Tennis Center"
     },
     {
       "source": "ut",
@@ -12943,10 +12807,87 @@
     },
     {
       "source": "ut",
+      "title": "2027 Texas Conference on Digital Libraries",
+      "url": "https://calendar.utexas.edu/event/2027-texas-conference-on-digital-libraries",
+      "start": "2027-05-26",
+      "location": "Commons Conference Center"
+    },
+    {
+      "source": "ut",
+      "title": "Assembly Committee Meetings",
+      "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
+      "start": "2027-05-26",
+      "location": "WCP 2.302"
+    },
+    {
+      "source": "ut",
+      "title": "Cannabis Recovery",
+      "url": "https://calendar.utexas.edu/event/cannabis-recovery-5606",
+      "start": "2027-05-26",
+      "location": "Center for Students in Recovery, WCP 2.112"
+    },
+    {
+      "source": "ut",
+      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
+      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
+      "start": "2027-05-26",
+      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
+    },
+    {
+      "source": "ut",
       "title": "Harry Potter and the Cursed Child",
       "url": "https://calendar.utexas.edu/event/harry-potter-and-the-cursed-child",
       "start": "2027-05-26",
       "location": "Bass Concert Hall, Performing Arts Center (PAC)"
+    },
+    {
+      "source": "ut",
+      "title": "Hullabaloo Hooray: The History of Texas Spirit",
+      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
+      "start": "2027-05-26",
+      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
+    },
+    {
+      "source": "ut",
+      "title": "Spring Graduate Course - Battery Systems Engineering",
+      "url": "https://calendar.utexas.edu/event/spring-graduate-course-battery-systems-engineering",
+      "start": "2027-05-26",
+      "location": null
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Women's Golf vs NCAA Championship Match Play",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-womens-golf-vs-ncaa-championship-match-play-1243",
+      "start": "2027-05-26",
+      "location": "Carlsbad, Calif."
+    },
+    {
+      "source": "ut",
+      "title": "2027 Texas Conference on Digital Libraries",
+      "url": "https://calendar.utexas.edu/event/2027-texas-conference-on-digital-libraries",
+      "start": "2027-05-27",
+      "location": "Commons Conference Center"
+    },
+    {
+      "source": "ut",
+      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
+      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
+      "start": "2027-05-27",
+      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
+    },
+    {
+      "source": "ut",
+      "title": "Harry Potter and the Cursed Child",
+      "url": "https://calendar.utexas.edu/event/harry-potter-and-the-cursed-child",
+      "start": "2027-05-27",
+      "location": "Bass Concert Hall, Performing Arts Center (PAC)"
+    },
+    {
+      "source": "ut",
+      "title": "Hullabaloo Hooray: The History of Texas Spirit",
+      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
+      "start": "2027-05-27",
+      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
     },
     {
       "source": "internal",
@@ -12957,6 +12898,118 @@
       "location": "",
       "speaker": null,
       "end": null
+    },
+    {
+      "source": "ut",
+      "title": "SMART Recovery",
+      "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
+      "start": "2027-05-27",
+      "location": "Center for Students in Recovery, WCP 2.112"
+    },
+    {
+      "source": "ut",
+      "title": "Spring Graduate Course - Battery Systems Engineering",
+      "url": "https://calendar.utexas.edu/event/spring-graduate-course-battery-systems-engineering",
+      "start": "2027-05-27",
+      "location": null
+    },
+    {
+      "source": "ut",
+      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
+      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
+      "start": "2027-05-28",
+      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
+    },
+    {
+      "source": "ut",
+      "title": "Harry Potter and the Cursed Child",
+      "url": "https://calendar.utexas.edu/event/harry-potter-and-the-cursed-child",
+      "start": "2027-05-28",
+      "location": "Bass Concert Hall, Performing Arts Center (PAC)"
+    },
+    {
+      "source": "ut",
+      "title": "Hullabaloo Hooray: The History of Texas Spirit",
+      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
+      "start": "2027-05-28",
+      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
+    },
+    {
+      "source": "ut",
+      "title": "Longhorn Recovery Circle",
+      "url": "https://calendar.utexas.edu/event/longhorn-recovery-circle-1410",
+      "start": "2027-05-28",
+      "location": "Center for Students in Recovery, WCP 2.112"
+    },
+    {
+      "source": "ut",
+      "title": "Spring Graduate Course - Battery Systems Engineering",
+      "url": "https://calendar.utexas.edu/event/spring-graduate-course-battery-systems-engineering",
+      "start": "2027-05-28",
+      "location": null
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Men's Golf vs NCAA Championship Stroke Play",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-mens-golf-vs-ncaa-championship-stroke-play-5383",
+      "start": "2027-05-28",
+      "location": "Carlsbad, California"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Rowing vs NCAA Championship",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-rowing-vs-ncaa-championship-7286",
+      "start": "2027-05-28",
+      "location": "Sarasota, Fla."
+    },
+    {
+      "source": "ut",
+      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
+      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
+      "start": "2027-05-29",
+      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
+    },
+    {
+      "source": "ut",
+      "title": "Harry Potter and the Cursed Child",
+      "url": "https://calendar.utexas.edu/event/harry-potter-and-the-cursed-child",
+      "start": "2027-05-29",
+      "location": "Bass Concert Hall, Performing Arts Center (PAC)"
+    },
+    {
+      "source": "ut",
+      "title": "Spring Graduate Course - Battery Systems Engineering",
+      "url": "https://calendar.utexas.edu/event/spring-graduate-course-battery-systems-engineering",
+      "start": "2027-05-29",
+      "location": null
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Men's Golf vs NCAA Championship Stroke Play",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-mens-golf-vs-ncaa-championship-stroke-play-1444",
+      "start": "2027-05-29",
+      "location": "Carlsbad, California"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Rowing vs NCAA Championship",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-rowing-vs-ncaa-championship-841",
+      "start": "2027-05-29",
+      "location": "Sarasota, Fla."
+    },
+    {
+      "source": "ut",
+      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
+      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
+      "start": "2027-05-30",
+      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
+    },
+    {
+      "source": "ut",
+      "title": "Harry Potter and the Cursed Child",
+      "url": "https://calendar.utexas.edu/event/harry-potter-and-the-cursed-child",
+      "start": "2027-05-30",
+      "location": "Bass Concert Hall, Performing Arts Center (PAC)"
     },
     {
       "source": "internal",
