@@ -1,21 +1,11 @@
 {
-  "updated": "2026-12-18T21:42:56.243538+00:00",
+  "updated": "2026-12-19T11:41:49.113216+00:00",
   "counts": {
     "public": 0,
-    "internal": 153,
+    "internal": 152,
     "ut": 0
   },
   "events": [
-    {
-      "source": "internal",
-      "title": "Office of Faculty Academic Affairs: Friday Office Hours",
-      "url": "https://intranet.dellmed.utexas.edu/event/1018487/2026/12/18",
-      "start": "2026-12-18",
-      "time": "8:00am – 9:00 am",
-      "location": "",
-      "speaker": null,
-      "end": null
-    },
     {
       "source": "internal",
       "title": "IT Office Hour (DPRI)",
