@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T00:13:23.076783+00:00",
+  "updated": "2026-12-22T13:42:26.578313+00:00",
   "counts": {
     "public": 0,
     "internal": 152,
-    "ut": 1817
+    "ut": 1830
   },
   "events": [
     {
@@ -3176,6 +3176,13 @@
       "location": "Quadrangle Room, Texas Union, 3.304"
     },
     {
+      "source": "ut",
+      "title": "Patent Basics",
+      "url": "https://calendar.utexas.edu/event/patent-basics-334",
+      "start": "2027-01-26",
+      "location": null
+    },
+    {
       "source": "internal",
       "title": "Quality Improvement Coaching Office Hours",
       "url": "https://intranet.dellmed.utexas.edu/event/1039334/2027/01/26",
@@ -3386,6 +3393,13 @@
       "location": "",
       "speaker": null,
       "end": null
+    },
+    {
+      "source": "ut",
+      "title": "Introduction to EndNote",
+      "url": "https://calendar.utexas.edu/event/introduction-to-endnote",
+      "start": "2027-01-28",
+      "location": null
     },
     {
       "source": "ut",
@@ -3942,6 +3956,13 @@
       "url": "https://calendar.utexas.edu/event/taisha-carrington-bringdown-heaven-andearth",
       "start": "2027-02-01",
       "location": "Visual Arts Center, Art Building (ART)"
+    },
+    {
+      "source": "ut",
+      "title": "U.S. Work Visas &amp\\; Immigration Options After Graduation",
+      "url": "https://calendar.utexas.edu/event/us-work-visas-amp-immigration-options-after-graduation",
+      "start": "2027-02-01",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classrooms ABC"
     },
     {
       "source": "ut",
@@ -4968,6 +4989,13 @@
     },
     {
       "source": "ut",
+      "title": "Faith and Fear: America’s Relationship with War Since 1945",
+      "url": "https://calendar.utexas.edu/event/faith-and-fear-americas-relationship-with-war-since-1945",
+      "start": "2027-02-11",
+      "location": "SRH 3.122"
+    },
+    {
+      "source": "ut",
       "title": "Fieldwork Projects: Folio Revisited",
       "url": "https://calendar.utexas.edu/event/fieldwork-projects-folio-revisited",
       "start": "2027-02-11",
@@ -5010,6 +5038,13 @@
       "url": "https://calendar.utexas.edu/event/johanna-warren-live-at-the-cactus-cafe",
       "start": "2027-02-11",
       "location": "Cactus Cafe"
+    },
+    {
+      "source": "ut",
+      "title": "Language Love Fest",
+      "url": "https://calendar.utexas.edu/event/language-love-fest-4235",
+      "start": "2027-02-11",
+      "location": "Glickman Suite, RLP 1.302"
     },
     {
       "source": "ut",
@@ -5164,6 +5199,20 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-tennis-vs-ita-national-indoors",
       "start": "2027-02-12",
       "location": "Clemson/Columbia, S.C."
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Lamar",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-lamar",
+      "start": "2027-02-12",
+      "location": "Honolulu, Hawai'i, Rainbow Wahine Softball Stadium"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Oregon",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-oregon",
+      "start": "2027-02-12",
+      "location": "Honolulu, Hawai'i, Rainbow Wahine Softball Stadium"
     },
     {
       "source": "ut",
@@ -5370,6 +5419,20 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball vs San Diego State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-san-diego-state",
+      "start": "2027-02-14",
+      "location": "Honolulu, Hawai'i, Rainbow Wahine Softball Stadium"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Utah Valley",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-utah-valley",
+      "start": "2027-02-14",
+      "location": "Honolulu, Hawai'i, Rainbow Wahine Softball Stadium"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Basketball vs Texas A&M  - Cotton Holdings Lone Star Showdown",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-basketball-vs-texas-am-9844",
       "start": "2027-02-14",
@@ -5472,6 +5535,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-tennis-vs-ita-national-indoors",
       "start": "2027-02-15",
       "location": "Clemson/Columbia, S.C."
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Hawaii",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-hawaii",
+      "start": "2027-02-15",
+      "location": "Honolulu, Hawai'i, Rainbow Wahine Softball Stadium"
     },
     {
       "source": "ut",
@@ -5736,6 +5806,13 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball at Cal State Fullerton",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-at-cal-state-fullerton",
+      "start": "2027-02-17",
+      "location": "Fullerton, Calif., Anderson Family Field"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Swimming and Diving vs SEC Championship",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-swimming-and-diving-vs-sec-championship-7003",
       "start": "2027-02-17",
@@ -5768,6 +5845,13 @@
       "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
       "start": "2027-02-18",
       "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
+    },
+    {
+      "source": "ut",
+      "title": "Enhancing Your Research Workflow",
+      "url": "https://calendar.utexas.edu/event/enhancing-your-research-workflow",
+      "start": "2027-02-18",
+      "location": null
     },
     {
       "source": "ut",
@@ -5868,6 +5952,13 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball at Long Beach State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-at-long-beach-state",
+      "start": "2027-02-18",
+      "location": "Long Beach, Calif., LBSU Softball Complex"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Swimming and Diving vs SEC Championship",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-swimming-and-diving-vs-sec-championship-320",
       "start": "2027-02-18",
@@ -5963,6 +6054,13 @@
       "url": "https://calendar.utexas.edu/event/smart-recovery-1188",
       "start": "2027-02-19",
       "location": "Center for Students in Recovery, WCP 2.112"
+    },
+    {
+      "source": "ut",
+      "title": "STEM Job Search Bootcamp\\, Part 2: Telling Your Story",
+      "url": "https://calendar.utexas.edu/event/stem-job-search-bootcamp-part-2-telling-your-story",
+      "start": "2027-02-19",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classrooms ABC"
     },
     {
       "source": "ut",
@@ -6131,6 +6229,27 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-rowing-at-ucf-8268",
       "start": "2027-02-20",
       "location": "Orlando, Fla."
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball at San Diego State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-at-san-diego-state",
+      "start": "2027-02-20",
+      "location": "San Diego, Calif., SDSU Softball Stadium"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs LMU",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-lmu",
+      "start": "2027-02-20",
+      "location": "San Diego, Calif. , SDSU Softball Stadium"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Portland State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-portland-state",
+      "start": "2027-02-20",
+      "location": "San Diego, Calif., SDSU Softball Stadium"
     },
     {
       "source": "ut",
@@ -6441,6 +6560,13 @@
     },
     {
       "source": "ut",
+      "title": "AI Drop-by",
+      "url": "https://calendar.utexas.edu/event/ai-drop-by-6139",
+      "start": "2027-02-24",
+      "location": "Perry-Castañeda Library (PCL), PCL Lobby"
+    },
+    {
+      "source": "ut",
       "title": "Adraint Bereal: As It Appears",
       "url": "https://calendar.utexas.edu/event/adraint-bereal-as-it-appears-6538",
       "start": "2027-02-24",
@@ -6748,6 +6874,20 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball vs Oklahoma State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-oklahoma-state",
+      "start": "2027-02-25",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Sam Houston",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-sam-houston",
+      "start": "2027-02-25",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Swimming and Diving vs Last Chance Meet",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-swimming-and-diving-vs-last-chance-meet",
       "start": "2027-02-25",
@@ -6801,6 +6941,13 @@
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-02-26",
       "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
+    },
+    {
+      "source": "ut",
+      "title": "HASS Job Search Bootcamp\\, Part 2: Telling Your Story",
+      "url": "https://calendar.utexas.edu/event/hass-job-search-bootcamp-part-2-telling-your-story",
+      "start": "2027-02-26",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classrooms ABC"
     },
     {
       "source": "ut",
@@ -6885,6 +7032,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-baseball-vs-washington-state",
       "start": "2027-02-26",
       "location": "Austin, Texas, UFCU Disch-Falk Field"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Louisiana",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-louisiana",
+      "start": "2027-02-26",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "source": "ut",
@@ -7049,6 +7203,20 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball vs Oklahoma State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-oklahoma-state-8507",
+      "start": "2027-02-27",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Saint Joseph",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-saint-joseph",
+      "start": "2027-02-27",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Track & Field / Cross Country vs SEC Indoor Championships",
       "url": "https://calendar.utexas.edu/event/university-of-texas-track-field-cross-country-vs-sec-indoor-championships-8809",
       "start": "2027-02-27",
@@ -7179,6 +7347,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-golf-at-cabo-collegiate",
       "start": "2027-02-28",
       "location": "Cabo San Lucas, Mexico"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Louisiana",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-louisiana-7984",
+      "start": "2027-02-28",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "source": "ut",
@@ -7336,6 +7511,13 @@
       "location": "",
       "speaker": null,
       "end": null
+    },
+    {
+      "source": "ut",
+      "title": "Digital Scholars in Practice: \"Reading 3\\,987 Letters: What a Computer Sees That Print Cannot”",
+      "url": "https://calendar.utexas.edu/event/digital-scholars-in-practice-reading-3987-letters-what-a-computer-sees-that-print-cannot",
+      "start": "2027-03-02",
+      "location": "Perry-Castañeda Library (PCL), PCL 2.202"
     },
     {
       "source": "ut",
@@ -7580,10 +7762,24 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball vs New Mexico",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-new-mexico",
+      "start": "2027-03-03",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Golf vs Darius Rucker Intercollegiate",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-golf-vs-darius-rucker-intercollegiate-7421",
       "start": "2027-03-03",
       "location": "Hilton Head, S.C."
+    },
+    {
+      "source": "ut",
+      "title": "AI Fluency for Researchers: A Critical Framework",
+      "url": "https://calendar.utexas.edu/event/ai-fluency-for-researchers-a-critical-framework",
+      "start": "2027-03-04",
+      "location": null
     },
     {
       "source": "ut",
@@ -7877,6 +8073,20 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball vs McNeese State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-mcneese-state",
+      "start": "2027-03-05",
+      "location": "Lubbock, Texas, Tracy Sellers Field"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Texas Tech",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-texas-tech-2829",
+      "start": "2027-03-05",
+      "location": "Lubbock, Texas, Tracy Sellers Field"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Tennis vs Ole Miss",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-tennis-vs-ole-miss-5188",
       "start": "2027-03-05",
@@ -7944,6 +8154,20 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-tennis-at-louisiana-state",
       "start": "2027-03-06",
       "location": "Baton Rouge, La., LSU Tennis Complex"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Missouri State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-missouri-state",
+      "start": "2027-03-06",
+      "location": "Lubbock, Texas, Tracy Sellers Field"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs UTEP",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-utep",
+      "start": "2027-03-06",
+      "location": "Lubbock, Texas, Tracy Sellers Field"
     },
     {
       "source": "ut",
@@ -8118,6 +8342,13 @@
     },
     {
       "source": "ut",
+      "title": "AI Drop-by",
+      "url": "https://calendar.utexas.edu/event/ai-drop-by-6139",
+      "start": "2027-03-10",
+      "location": "Perry-Castañeda Library (PCL), PCL Lobby"
+    },
+    {
+      "source": "ut",
       "title": "Alternative Improvisation Music Ensemble",
       "url": "https://calendar.utexas.edu/event/alternative-improvisation-music-ensemble-2959",
       "start": "2027-03-10",
@@ -8240,6 +8471,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-swimming-and-diving-vs-ncaa-zone-d-diving-6091",
       "start": "2027-03-10",
       "location": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Princeton",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-princeton",
+      "start": "2027-03-10",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "source": "ut",
@@ -8634,6 +8872,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-baseball-vs-tarleton-state-9834",
       "start": "2027-03-16",
       "location": "Austin, Texas, UFCU Disch-Falk Field"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball at Tarleton State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-at-tarleton-state",
+      "start": "2027-03-16",
+      "location": "Stephenville, Texas, Tarleton State Softball Complex"
     },
     {
       "source": "ut",
@@ -9121,6 +9366,13 @@
     },
     {
       "source": "ut",
+      "title": "AI in Publishing: Ethics",
+      "url": "https://calendar.utexas.edu/event/ai-in-publishing-ethics",
+      "start": "2027-03-25",
+      "location": null
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-03-25",
@@ -9470,6 +9722,13 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball vs Texas State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-texas-state-7894",
+      "start": "2027-03-31",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-04-01",
@@ -9552,6 +9811,13 @@
       "source": "ut",
       "title": "International Grad Student Alumni Panel",
       "url": "https://calendar.utexas.edu/event/international-grad-student-alumni-panel",
+      "start": "2027-04-02",
+      "location": "Virtual"
+    },
+    {
+      "source": "ut",
+      "title": "International Graduate Student &amp\\; Postdoc Job Search Panel",
+      "url": "https://calendar.utexas.edu/event/international-graduate-student-amp-postdoc-job-search-panel",
       "start": "2027-04-02",
       "location": "Virtual"
     },
@@ -10286,6 +10552,13 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball at Southeastern Louisiana",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-at-southeastern-louisiana",
+      "start": "2027-04-14",
+      "location": "Hammond, La., North Oak Park"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-04-15",
@@ -10829,6 +11102,13 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball at UCF",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-at-ucf",
+      "start": "2027-04-23",
+      "location": "Orlando, Fla. , UCF Softball Complex"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Tennis vs SEC Tournament",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-tennis-vs-sec-tournament",
       "start": "2027-04-23",
@@ -10889,6 +11169,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-rowing-vs-stanford",
       "start": "2027-04-24",
       "location": "Austin, Texas, Lady Bird Lake"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball at UCF",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-at-ucf-9962",
+      "start": "2027-04-24",
+      "location": "Orlando, Fla. , UCF Softball Complex"
     },
     {
       "source": "ut",
@@ -11006,6 +11293,13 @@
       "end": null
     },
     {
+      "source": "ut",
+      "title": "Just in Time Job Search Bootcamp",
+      "url": "https://calendar.utexas.edu/event/just-in-time-job-search-bootcamp",
+      "start": "2027-04-27",
+      "location": "Peter T. Flawn Academic Center (FAC) 2.142 - Classrooms ABC"
+    },
+    {
       "source": "internal",
       "title": "Quality Improvement Coaching Office Hours",
       "url": "https://intranet.dellmed.utexas.edu/event/1039334/2027/04/27",
@@ -11042,6 +11336,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-tennis-vs-sec-championships-9867",
       "start": "2027-04-27",
       "location": "Nashville, Tenn., Bronlwee O. Currey Jr. Tennis Center"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Baylor",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-baylor-4571",
+      "start": "2027-04-27",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "source": "ut",
@@ -11269,6 +11570,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-tennis-vs-sec-championships-9867",
       "start": "2027-05-01",
       "location": "Nashville, Tenn., Bronlwee O. Currey Jr. Tennis Center"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs Mississippi State",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-mississippi-state-3658",
+      "start": "2027-05-01",
+      "location": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "source": "ut",
@@ -11732,6 +12040,13 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball vs TBA",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-tba-1506",
+      "start": "2027-05-11",
+      "location": "Madison, Ala. , Toyota Field"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Golf vs NCAA Regional Championship",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-golf-vs-ncaa-regional-championship-7801",
       "start": "2027-05-11",
@@ -11795,6 +12110,13 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball vs TBA",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-tba-4606",
+      "start": "2027-05-12",
+      "location": "Madison, Ala. , Toyota Field"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Golf vs NCAA Regional Championship",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-golf-vs-ncaa-regional-championship-6080",
       "start": "2027-05-12",
@@ -11840,6 +12162,13 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball vs TBA",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-tba-5100",
+      "start": "2027-05-13",
+      "location": "Madison, Ala. , Toyota Field"
+    },
+    {
+      "source": "ut",
       "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
       "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
       "start": "2027-05-14",
@@ -11882,6 +12211,13 @@
     },
     {
       "source": "ut",
+      "title": "University of Texas Softball vs TBA",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-tba-6307",
+      "start": "2027-05-14",
+      "location": "Madison, Ala. , Toyota Field"
+    },
+    {
+      "source": "ut",
       "title": "University of Texas Women's Tennis vs NCAA Super Regionals",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-tennis-vs-ncaa-super-regionals",
       "start": "2027-05-14",
@@ -11914,6 +12250,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-mens-tennis-vs-ncaa-super-regionals",
       "start": "2027-05-15",
       "location": "TBA"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Softball vs TBA",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-softball-vs-tba-7796",
+      "start": "2027-05-15",
+      "location": "Madison, Ala. , Toyota Field"
     },
     {
       "source": "ut",
@@ -13674,27 +14017,6 @@
       "end": null
     },
     {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-06",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-09",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-10",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
       "source": "internal",
       "title": "IT Office Hour (DPRI)",
       "url": "https://intranet.dellmed.utexas.edu/event/864131/2027/08/10",
@@ -13703,20 +14025,6 @@
       "location": "",
       "speaker": null,
       "end": null
-    },
-    {
-      "source": "ut",
-      "title": "Assembly Committee Meetings",
-      "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
-      "start": "2027-08-11",
-      "location": "WCP 2.302"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-11",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
     },
     {
       "source": "internal",
@@ -13729,20 +14037,6 @@
       "end": null
     },
     {
-      "source": "ut",
-      "title": "TAMALES: Texas Assistive Technology Makers Alliance",
-      "url": "https://calendar.utexas.edu/event/tamales-texas-assistive-technology-makers-alliance-8681",
-      "start": "2027-08-11",
-      "location": null
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-12",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
       "source": "internal",
       "title": "IT Office Hour (DPRI)",
       "url": "https://intranet.dellmed.utexas.edu/event/864131/2027/08/12",
@@ -13751,27 +14045,6 @@
       "location": "",
       "speaker": null,
       "end": null
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-13",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-16",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-17",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
     },
     {
       "source": "internal",
@@ -13794,34 +14067,6 @@
       "end": null
     },
     {
-      "source": "ut",
-      "title": "TAMALES - Texas Assistive Technology Makers Alliance",
-      "url": "https://calendar.utexas.edu/event/tamales-texas-assistive-technology-makers-alliance",
-      "start": "2027-08-17",
-      "location": null
-    },
-    {
-      "source": "ut",
-      "title": "Assembly Committee Meetings",
-      "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
-      "start": "2027-08-18",
-      "location": "WCP 2.302"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-18",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-19",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
       "source": "internal",
       "title": "IT Office Hour (DPRI)",
       "url": "https://intranet.dellmed.utexas.edu/event/864131/2027/08/19",
@@ -13840,34 +14085,6 @@
       "location": "",
       "speaker": null,
       "end": null
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-20",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "H-E-B Free Fourth Sunday",
-      "url": "https://calendar.utexas.edu/event/h-e-b-free-fourth-sunday-6195",
-      "start": "2027-08-22",
-      "location": "Texas Science & Natural History Museum"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-23",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-24",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
     },
     {
       "source": "internal",
@@ -13890,20 +14107,6 @@
       "end": null
     },
     {
-      "source": "ut",
-      "title": "Assembly Committee Meetings",
-      "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
-      "start": "2027-08-25",
-      "location": "WCP 2.302"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-25",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
       "source": "internal",
       "title": "IT Office Hour (HDB & Zoom)",
       "url": "https://intranet.dellmed.utexas.edu/event/864130/2027/08/25",
@@ -13912,13 +14115,6 @@
       "location": "",
       "speaker": null,
       "end": null
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-26",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
     },
     {
       "source": "internal",
@@ -13931,34 +14127,6 @@
       "end": null
     },
     {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-27",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "University of Texas Football vs New Mexico State",
-      "url": "https://calendar.utexas.edu/event/university-of-texas-football-vs-new-mexico-state",
-      "start": "2027-08-28",
-      "location": "Austin, Texas, DKR-Texas Memorial Stadium"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-30",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-08-31",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
       "source": "internal",
       "title": "IT Office Hour (DPRI)",
       "url": "https://intranet.dellmed.utexas.edu/event/864131/2027/08/31",
@@ -13967,27 +14135,6 @@
       "location": "",
       "speaker": null,
       "end": null
-    },
-    {
-      "source": "ut",
-      "title": "Assembly Committee Meetings",
-      "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
-      "start": "2027-09-01",
-      "location": "WCP 2.302"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-09-01",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-09-02",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
     },
     {
       "source": "internal",
@@ -14000,27 +14147,6 @@
       "end": null
     },
     {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-09-03",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
-      "source": "ut",
-      "title": "University of Texas Football vs Michigan",
-      "url": "https://calendar.utexas.edu/event/university-of-texas-football-vs-michigan",
-      "start": "2027-09-04",
-      "location": "Austin, Texas, DKR-Texas Memorial Stadium"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-09-06",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
       "source": "internal",
       "title": "Cybersecurity & Compliance Office Hour",
       "url": "https://intranet.dellmed.utexas.edu/event/751984/2027/09/07",
@@ -14029,13 +14155,6 @@
       "location": "",
       "speaker": null,
       "end": null
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-09-07",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
     },
     {
       "source": "internal",
@@ -14048,20 +14167,6 @@
       "end": null
     },
     {
-      "source": "ut",
-      "title": "Assembly Committee Meetings",
-      "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
-      "start": "2027-09-08",
-      "location": "WCP 2.302"
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-09-08",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
-    },
-    {
       "source": "internal",
       "title": "IT Office Hour (HDB & Zoom)",
       "url": "https://intranet.dellmed.utexas.edu/event/864130/2027/09/08",
@@ -14070,20 +14175,6 @@
       "location": "",
       "speaker": null,
       "end": null
-    },
-    {
-      "source": "ut",
-      "title": "TAMALES: Texas Assistive Technology Makers Alliance",
-      "url": "https://calendar.utexas.edu/event/tamales-texas-assistive-technology-makers-alliance-8681",
-      "start": "2027-09-08",
-      "location": null
-    },
-    {
-      "source": "ut",
-      "title": "Hullabaloo Hooray: The History of Texas Spirit",
-      "url": "https://calendar.utexas.edu/event/hullabaloo-hooray-the-history-of-texas-spirit",
-      "start": "2027-09-09",
-      "location": "H.J. Lutcher Stark Center for Physical Culture & Sports, NEZ 5.700"
     },
     {
       "source": "internal",
