@@ -1,74 +1,11 @@
 {
-  "updated": "2026-12-27T21:58:40.911153+00:00",
+  "updated": "2026-12-28T15:55:40.548896+00:00",
   "counts": {
     "public": 0,
     "internal": 147,
-    "ut": 1864
+    "ut": 1862
   },
   "events": [
-    {
-      "source": "ut",
-      "title": "Adraint Bereal: As It Appears",
-      "url": "https://calendar.utexas.edu/event/adraint-bereal-as-it-appears-6538",
-      "start": "2026-12-27",
-      "location": "Visual Arts Center, Art Building (ART)"
-    },
-    {
-      "source": "ut",
-      "title": "Career Storytelling Workshop",
-      "url": "https://calendar.utexas.edu/event/career-storytelling-workshop",
-      "start": "2026-12-27",
-      "location": "Peter T. Flawn Academic Center (FAC) 2.134 Conference Room"
-    },
-    {
-      "source": "ut",
-      "title": "Comics and Zines: Staff Picks from the Benson Collection",
-      "url": "https://calendar.utexas.edu/event/comics-and-zines-staff-picks-from-the-benson-collection",
-      "start": "2026-12-27",
-      "location": "Benson Latin American Collection, Nettie Lee Benson Latin American Collection, Second Floor Gallery Space"
-    },
-    {
-      "source": "ut",
-      "title": "Fortlandia",
-      "url": "https://calendar.utexas.edu/event/fortlandia-6277",
-      "start": "2026-12-27",
-      "location": "Lady Bird Johnson Wildflower Center"
-    },
-    {
-      "source": "ut",
-      "title": "Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legacy Exhibition",
-      "url": "https://calendar.utexas.edu/event/gloria-anzalduas-borderlands-la-frontera-a-40-year-legacy-exhibition",
-      "start": "2026-12-27",
-      "location": "Benson Latin American Collection, Rare Books Reading Room, SRH 1.101"
-    },
-    {
-      "source": "ut",
-      "title": "H-E-B Free Fourth Sunday",
-      "url": "https://calendar.utexas.edu/event/h-e-b-free-fourth-sunday-4810",
-      "start": "2026-12-27",
-      "location": "Texas Science & Natural History Museum"
-    },
-    {
-      "source": "ut",
-      "title": "How to Grow the Cowpea: Survival Strategies from the U.S. South",
-      "url": "https://calendar.utexas.edu/event/how-to-grow-the-cowpea-survival-strategies-from-the-ussouth-4729",
-      "start": "2026-12-27",
-      "location": "Visual Arts Center, Art Building (ART)"
-    },
-    {
-      "source": "ut",
-      "title": "Luminations",
-      "url": "https://calendar.utexas.edu/event/luminations-145",
-      "start": "2026-12-27",
-      "location": "Lady Bird Johnson Wildflower Center"
-    },
-    {
-      "source": "ut",
-      "title": "Openminds NextGen 2027 Applications are OPEN!",
-      "url": "https://calendar.utexas.edu/event/openminds-nextgen-2027-applications-are-open",
-      "start": "2026-12-27",
-      "location": null
-    },
     {
       "source": "ut",
       "title": "Adraint Bereal: As It Appears",
@@ -625,7 +562,7 @@
     },
     {
       "source": "ut",
-      "title": "University of Texas Women's Basketball vs South Carolina  - presented by Huntington Bank",
+      "title": "University of Texas Women's Basketball vs No. 1 South Carolina  - presented by Huntington Bank",
       "url": "https://calendar.utexas.edu/event/university-of-texas-womens-basketball-vs-south-carolina-9782",
       "start": "2027-01-03",
       "location": "Austin, Texas, Moody Center"
@@ -14523,6 +14460,55 @@
       "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
       "start": "2027-11-10",
       "location": "WCP 2.302"
+    },
+    {
+      "source": "ut",
+      "title": "TAMALES: Texas Assistive Technology Makers Alliance",
+      "url": "https://calendar.utexas.edu/event/tamales-texas-assistive-technology-makers-alliance-8681",
+      "start": "2027-11-10",
+      "location": null
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Football vs Georgia",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-football-vs-georgia-6186",
+      "start": "2027-11-13",
+      "location": "Austin, Texas, DKR-Texas Memorial Stadium"
+    },
+    {
+      "source": "ut",
+      "title": "TAMALES - Texas Assistive Technology Makers Alliance",
+      "url": "https://calendar.utexas.edu/event/tamales-texas-assistive-technology-makers-alliance",
+      "start": "2027-11-16",
+      "location": null
+    },
+    {
+      "source": "ut",
+      "title": "Assembly Committee Meetings",
+      "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
+      "start": "2027-11-17",
+      "location": "WCP 2.302"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Football at Arkansas",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-football-at-arkansas",
+      "start": "2027-11-20",
+      "location": "Fayetteville, Ark., Donald W. Reynolds Razorback Stadium"
+    },
+    {
+      "source": "ut",
+      "title": "Assembly Committee Meetings",
+      "url": "https://calendar.utexas.edu/event/assembly-committee-meetings",
+      "start": "2027-11-24",
+      "location": "WCP 2.302"
+    },
+    {
+      "source": "ut",
+      "title": "University of Texas Football vs Texas A&M",
+      "url": "https://calendar.utexas.edu/event/university-of-texas-football-vs-texas-am-2830",
+      "start": "2027-11-26",
+      "location": "Austin, Texas, DKR-Texas Memorial Stadium"
     }
   ]
 }
