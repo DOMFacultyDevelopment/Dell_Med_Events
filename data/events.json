@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-29T01:36:33.333982+00:00",
+  "updated": "2026-12-29T14:44:37.973055+00:00",
   "counts": {
     "public": 0,
     "internal": 147,
-    "ut": 1852
+    "ut": 1853
   },
   "events": [
     {
@@ -14439,6 +14439,13 @@
       "url": "https://calendar.utexas.edu/event/university-of-texas-football-vs-texas-am-2830",
       "start": "2027-11-26",
       "location": "Austin, Texas, DKR-Texas Memorial Stadium"
+    },
+    {
+      "source": "ut",
+      "title": "H-E-B Free Fourth Sunday",
+      "url": "https://calendar.utexas.edu/event/h-e-b-free-fourth-sunday-6195",
+      "start": "2027-11-28",
+      "location": "Texas Science & Natural History Museum"
     }
   ]
 }
