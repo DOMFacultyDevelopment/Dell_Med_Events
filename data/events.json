@@ -1,21 +1,11 @@
 {
-  "updated": "2026-12-30T13:52:29.273719+00:00",
+  "updated": "2026-12-31T00:00:42.267690+00:00",
   "counts": {
     "public": 0,
-    "internal": 145,
+    "internal": 144,
     "ut": 0
   },
   "events": [
-    {
-      "source": "internal",
-      "title": "IT Office Hour (HDB & Zoom)",
-      "url": "https://intranet.dellmed.utexas.edu/event/864130/2026/12/30",
-      "start": "2026-12-30",
-      "time": "3:00pm – 4:00 pm",
-      "location": "",
-      "speaker": null,
-      "end": null
-    },
     {
       "source": "internal",
       "title": "IT Office Hour (DPRI)",
